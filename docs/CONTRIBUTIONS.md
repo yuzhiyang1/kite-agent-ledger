@@ -1,14 +1,14 @@
 # 指定项目的每日代码贡献
 
-更新日期：2026 年 11 月 28 日，按 Asia/Shanghai 记录开发日期。
+更新日期：2026 年 11 月 30 日，按 Asia/Shanghai 记录开发日期。
 
 ## 目标和统计范围
 
 用户于 2026 年 11 月 28 日明确要求**再贡献十天，每天目标 20 个独立、有实际价值的上游代码 PR**。新窗口为 **2026-11-28 至 2026-12-07（Asia/Shanghai，首尾均计）**，今天已有的合规源代码投稿计入。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；任务不足如实记录缺口，不拆分同一问题凑数。自己仓库的材料 PR、Open Dev Data 登记及单独 CI/组合验证分支不计代码 PR。
 
-当前累计 **73 个代码 PR：22 个已合并、51 个待审核**（Hono 35、Explorer 30、ZK 4、Axum 4）。11 月 27 日实际 20/20；11 月 28 日实际 **20/20**：上午 Hono #186，加上本次新增 19 条独立修复。新窗口已发生 **1/10 个日期**，后续九个日期尚未发生，不预填贡献。详见 [当日审查](reviews/2026-11-28.md)。
+当前累计 **93 个代码 PR：24 个已合并、69 个待审核**（Hono 36、Explorer 48、ZK 4、Axum 5）。11 月 30 日实际 **20/20**：Hono 一项、Explorer 十八项、Axum 一项；每条独立源码和回归均通过逐次审查及精确源码 CI。11 月 28 日为 20/20；**11 月 29 日实际 0/20**，当日完成排查和回归准备但没有提交源码 PR，不能计作完成或补填日期。新窗口已发生三日，实际投稿日期 **2/10**，累计 **40/60**，已发生日期缺口二十条。今天的提交和昨日未提交的准备工作分别记录，详见 [11 月 30 日审查](reviews/2026-11-30.md)。
 
-旧轮从 11 月 19 日起的九日台账已达到 9/9；固定 Hono 本月连同 18 日共十个真实源作者日期（18–25、27–28），26 日排查/登记继续排除。今晨按旧门槛停用新增任务的记录属于当时快照，已由本次十天新授权替代；不能再按旧十五个/九日条件提前结束。新增数量不会增加同日日期。新窗口跨月：11 月三日与 12 月七日分别统计，七个 12 月日期仍不足主办方要求的自然月十日，不能跨月抵扣。
+旧轮从 11 月 19 日起的九日台账已达到 9/9；固定 Hono 本月连同 18 日共十一个真实源作者日期（18–25、27–28、30），26 日排查/登记继续排除。今晨按旧门槛停用新增任务的记录属于当时快照，已由本次十天新授权替代；不能再按旧十五个/九日条件提前结束。新增数量不会增加同日日期。新窗口跨月：11 月三日与 12 月七日分别统计，七个 12 月日期仍不足主办方要求的自然月十日，不能跨月抵扣。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -16,6 +16,26 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-11-30 | Hono [PR #195](https://github.com/BrKDDD/kite-x402-hono/pull/195)，关联 [Issue #194](https://github.com/BrKDDD/kite-x402-hono/issues/194) | 必需的 facilitator 验证只接受明确布尔 true，拒绝字符串或对象真值 | [e527377](https://github.com/yuzhiyang1/kite-x402-hono/commit/e52737728f9bc6359980a4d9c5ed0ee1c5af6fc0) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #190](https://github.com/CarryWang/kite-x402-explorer/pull/190)，关联 [Issue #170](https://github.com/CarryWang/kite-x402-explorer/issues/170) | 抵押生命周期拒绝非法毫秒时钟及溢出的冷却截止时间 | [4faa387](https://github.com/yuzhiyang1/kite-x402-explorer/commit/4faa38746eeadeaa31c2f1788bea3a4d117a8472) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #191](https://github.com/CarryWang/kite-x402-explorer/pull/191)，关联 [Issue #171](https://github.com/CarryWang/kite-x402-explorer/issues/171) | 组合权重与偏离门槛校验，零门槛下平衡资产继续 HOLD | [c451e78](https://github.com/yuzhiyang1/kite-x402-explorer/commit/c451e7856076c4cee66924c524e397aae4da0f86) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #192](https://github.com/CarryWang/kite-x402-explorer/pull/192)，关联 [Issue #172](https://github.com/CarryWang/kite-x402-explorer/issues/172) | 数据集质量验收拒绝非法整数基点门槛 | [f229950](https://github.com/yuzhiyang1/kite-x402-explorer/commit/f2299504d8e4b21f8a9f5c75765925c3feb46084) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #193](https://github.com/CarryWang/kite-x402-explorer/pull/193)，关联 [Issue #173](https://github.com/CarryWang/kite-x402-explorer/issues/173) | 仲裁入金条款与仲裁员列表隔离，法定票数必须为整数 | [267d12e](https://github.com/yuzhiyang1/kite-x402-explorer/commit/267d12e8fee6351087443ab2033208423a66846f) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #194](https://github.com/CarryWang/kite-x402-explorer/pull/194)，关联 [Issue #174](https://github.com/CarryWang/kite-x402-explorer/issues/174) | 证明验证与数据集定价使用同一记录快照 | [bb0949e](https://github.com/yuzhiyang1/kite-x402-explorer/commit/bb0949e21afcd5b36ccd0a11a92faef6b709fd14) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #195](https://github.com/CarryWang/kite-x402-explorer/pull/195)，关联 [Issue #175](https://github.com/CarryWang/kite-x402-explorer/issues/175) | 会话验证输入隔离，拒绝验证期间变更的共享授权并保留顺序扣额 | [9c90f73](https://github.com/yuzhiyang1/kite-x402-explorer/commit/9c90f73e08d83ec1623873f5b8b03c892dec8e69) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #196](https://github.com/CarryWang/kite-x402-explorer/pull/196)，关联 [Issue #176](https://github.com/CarryWang/kite-x402-explorer/issues/176) | 批次成员、授权哈希、结算金额及返回回执使用同一快照 | [3bda245](https://github.com/yuzhiyang1/kite-x402-explorer/commit/3bda2454c87cd746d95615090b0313bcac26cf29) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #197](https://github.com/CarryWang/kite-x402-explorer/pull/197)，关联 [Issue #177](https://github.com/CarryWang/kite-x402-explorer/issues/177) | 未知网络不能借用 Kite 名称及浏览器信息导出回执 | [022234b](https://github.com/yuzhiyang1/kite-x402-explorer/commit/022234b3b79e6b1556606a0496848031991aaefa) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #198](https://github.com/CarryWang/kite-x402-explorer/pull/198)，关联 [Issue #178](https://github.com/CarryWang/kite-x402-explorer/issues/178) | Gas 估算拒绝负数、非有限价格与结果溢出，保留合法零成本 | [4c52308](https://github.com/yuzhiyang1/kite-x402-explorer/commit/4c52308528ddfc64ea9c191eab65f295f63355d8) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #199](https://github.com/CarryWang/kite-x402-explorer/pull/199)，关联 [Issue #179](https://github.com/CarryWang/kite-x402-explorer/issues/179) | 异常检测历史拥有采样副本，并校验窗口容量与阈值 | [17bd6a8](https://github.com/yuzhiyang1/kite-x402-explorer/commit/17bd6a8a5b1866c996b435a50218a89fa5dd3624) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #200](https://github.com/CarryWang/kite-x402-explorer/pull/200)，关联 [Issue #180](https://github.com/CarryWang/kite-x402-explorer/issues/180) | 非法挑战窗口不具备罚没资格，也不产生非有限倒计时 | [8d332b3](https://github.com/yuzhiyang1/kite-x402-explorer/commit/8d332b34f4d91a0cc8a805a9b34a50d58bebf842) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #201](https://github.com/CarryWang/kite-x402-explorer/pull/201)，关联 [Issue #181](https://github.com/CarryWang/kite-x402-explorer/issues/181) | 异步链上回查前固定付款声明，避免重放 ID 与验证内容错配 | [0874f2c](https://github.com/yuzhiyang1/kite-x402-explorer/commit/0874f2c34ad999ff98e7b1fa24b332d77fe07eca) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #202](https://github.com/CarryWang/kite-x402-explorer/pull/202)，关联 [Issue #182](https://github.com/CarryWang/kite-x402-explorer/issues/182) | 统一订阅半开账期、恢复与续费边界，拒绝非法时钟及截止溢出 | [d39dec2](https://github.com/yuzhiyang1/kite-x402-explorer/commit/d39dec2103bb744124811d1904bf4176f367ec7d) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #203](https://github.com/CarryWang/kite-x402-explorer/pull/203)，关联 [Issue #183](https://github.com/CarryWang/kite-x402-explorer/issues/183) | 金库入金验证、初始抵押与后续存款记账绑定快照 | [8d5ff6c](https://github.com/yuzhiyang1/kite-x402-explorer/commit/8d5ff6c0b20c8e032e36cb2a7ffd8edfc5ba6815) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #204](https://github.com/CarryWang/kite-x402-explorer/pull/204)，关联 [Issue #184](https://github.com/CarryWang/kite-x402-explorer/issues/184) | 保险购买、索赔和赔付绑定各自已验证的条款与证据 | [2ff48ff](https://github.com/yuzhiyang1/kite-x402-explorer/commit/2ff48ffe1d6691e294d4652fc4185b29ad612247) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #205](https://github.com/CarryWang/kite-x402-explorer/pull/205)，关联 [Issue #185](https://github.com/CarryWang/kite-x402-explorer/issues/185) | 提前查询只暂时排除未来事件，不永久删除有效样本 | [b9b030c](https://github.com/yuzhiyang1/kite-x402-explorer/commit/b9b030c869b9013ae7b39f6c485008f388034fb2) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #206](https://github.com/CarryWang/kite-x402-explorer/pull/206)，关联 [Issue #186](https://github.com/CarryWang/kite-x402-explorer/issues/186) | 非法或未来回执时间触发告警，不能污染后续正常 nonce 审计 | [ced7a45](https://github.com/yuzhiyang1/kite-x402-explorer/commit/ced7a452fde15bdfd18567169856bdc6f124d442) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Explorer [PR #207](https://github.com/CarryWang/kite-x402-explorer/pull/207)，关联 [Issue #187](https://github.com/CarryWang/kite-x402-explorer/issues/187) | 发票验证期间预留发票与链内交易，防止重入复用付款并在失败时释放 | [6655d73](https://github.com/yuzhiyang1/kite-x402-explorer/commit/6655d7304b38132b39df19e0ac767f99f3a00062) | 待维护者审核；精确源码 Fork CI 已通过 |
+| 2026-11-30 | Axum [PR #212](https://github.com/tianzeshi-study/kite-x402-axum/pull/212)，关联 [Issue #211](https://github.com/tianzeshi-study/kite-x402-axum/issues/211) | 测试币 paid-call 验收在付款预检前拒绝非法端口和会被改写为默认端口的 0 | [7fdc1a5](https://github.com/yuzhiyang1/kite-x402-axum/commit/7fdc1a5d65c007abe23700c56b43b831df2d3b18) | 待维护者审核；精确源码 Fork CI 已通过 |
 | 2026-11-18 | Hono [PR #74](https://github.com/BrKDDD/kite-x402-hono/pull/74)，关联 [Issue #73](https://github.com/BrKDDD/kite-x402-hono/issues/73) | 修复最旧键为空字符串时认证缓存无法淘汰、持续突破容量上限的问题；新增三项回归 | [46fc252](https://github.com/yuzhiyang1/kite-x402-hono/commit/46fc25202ae917139e787c54ab74b0e03cd271ba) | 已于北京时间 11 月 18 日 23:25 合并，上游整合提交为 [09babdd](https://github.com/BrKDDD/kite-x402-hono/commit/09babdd3ff21f870482337be0a16cfb479c01bb5) |
 | 2026-11-19 | Hono [PR #78](https://github.com/BrKDDD/kite-x402-hono/pull/78)，关联 [Issue #77](https://github.com/BrKDDD/kite-x402-hono/issues/77) | 修复探测期间新增目标后，旧批次回写缓存、后续检查复用旧批次并漏报不健康依赖的问题 | [e8c33f4](https://github.com/yuzhiyang1/kite-x402-hono/commit/e8c33f4f6438f41add52b91a8ca1bd4fba0d9263) | 待审核；本人 Fork 与上游 CI 均已通过 |
 | 2026-11-19 | Hono [PR #81](https://github.com/BrKDDD/kite-x402-hono/pull/81)，关联 [Issue #79](https://github.com/BrKDDD/kite-x402-hono/issues/79) | 修复 CLI 预检测试把 URL pathname 当作系统路径、固定使用 /tmp，导致 Windows 或中文空格路径无法运行的问题 | [51a6b13](https://github.com/yuzhiyang1/kite-x402-hono/commit/51a6b13267ae1b18f2a1e7e0cb6239a579f6495a) | 已于北京时间 11 月 20 日 00:25 合并；原始开发日期保持 11 月 19 日，上游整合提交 [c6b5e1d](https://github.com/BrKDDD/kite-x402-hono/commit/c6b5e1d) |
@@ -72,7 +92,7 @@
 | 2026-11-27 | Explorer [PR #133](https://github.com/CarryWang/kite-x402-explorer/pull/133)，关联 [Issue #124](https://github.com/CarryWang/kite-x402-explorer/issues/124) | 订阅使用、退款和摘要绑定原套餐及提供方，复用现有续费身份规则 | [a74337c](https://github.com/yuzhiyang1/kite-x402-explorer/commit/a74337c6c85ee8db54a2b3def3bd45dbf0c2aa90) | 待审核；本人 Fork 精确源提交 CI 已通过；上游检查和维护者合并分别核验 |
 | 2026-11-27 | Axum [PR #181](https://github.com/tianzeshi-study/kite-x402-axum/pull/181)，关联 [Issue #180](https://github.com/tianzeshi-study/kite-x402-axum/issues/180) | 只读对账拒绝与所属回执矛盾的日志交易/区块元数据，保留缺失字段兼容 | [056f567](https://github.com/yuzhiyang1/kite-x402-axum/commit/056f567e52b670d604add1088c59eff68e7f40c8) | 已于北京时间 11-27 19:12 合并；原始开发日期保留 |
 
-| 2026-11-28 | Hono [PR #186](https://github.com/BrKDDD/kite-x402-hono/pull/186)，关联 [Issue #185](https://github.com/BrKDDD/kite-x402-hono/issues/185) | 在模式加载前拒绝未知 CLI 参数，防止拼错离线命令意外启动付费网关或发起诊断 HTTP | [a0d8001](https://github.com/yuzhiyang1/kite-x402-hono/commit/a0d8001853a933c23c62f8fb727fd58ba94ec8f3) | 待审核；Windows 全量/覆盖率各 464 通过，Fork 精确源完整 CI 通过；上游状态单独核对 |
+| 2026-11-28 | Hono [PR #186](https://github.com/BrKDDD/kite-x402-hono/pull/186)，关联 [Issue #185](https://github.com/BrKDDD/kite-x402-hono/issues/185) | 在模式加载前拒绝未知 CLI 参数，防止拼错离线命令意外启动付费网关或发起诊断 HTTP | [a0d8001](https://github.com/yuzhiyang1/kite-x402-hono/commit/a0d8001853a933c23c62f8fb727fd58ba94ec8f3) | 已于北京时间 2026-11-29 11:15 合并；原始开发日期保留 |
 
 五十四条原始代码提交的 GitHub 作者均已核实关联到本人账号 `yuzhiyang1`。合并时间不替代开发日期；同一天的多个 Commit 或 PR 不额外增加贡献日期。
 | 2026-11-28 | Hono [PR #188](https://github.com/BrKDDD/kite-x402-hono/pull/188)，关联 [Issue #187](https://github.com/BrKDDD/kite-x402-hono/issues/187) | 幂等缓存逐次时钟和 TTL 校验，非法参数不能留下永久缓存或破坏租约 | [53585d7](https://github.com/yuzhiyang1/kite-x402-hono/commit/53585d76b5a0f8c730aa7629c4e0d83550428782) | 待维护者审核；本人 Fork 精确源 CI 已通过，上游状态另行复核 |
@@ -309,3 +329,13 @@ Axum 两项 Windows Python 3.13 与独立 Linux Python 3.12 分别 54、55 项�
 Hono 完整 472 项/覆盖率及打包安装 CI 通过；Explorer 16 个精确源与额外组合快照的 17 个 Linux job 全部通过完整测试、构建、生产审计和隔离 Docker 验收，Windows 全部零失败并各保留八项既有 POSIX 跳过。Axum 完整上游 CI 通过，本地 Python 61 项。ZK 211 项 Vitest、14 项本地 EVM、类型/构建通过；Linux canonical npm ci 因上游 bundled fsevents 平台限制失败，明确记录后按 README 安装回退通过，既有缺失 ESLint 和 28 项依赖审计问题未宣称修复。完整链接及边界见当日审查。
 
 用户报告敏感信息邮件后暂停发布，另以官方 Gitleaks 8.30.1 离线复核四个贡献仓库与原创账本全部 Git refs，关闭仓库忽略与行内豁免，报告脱敏。九处历史命中逐项核实为上游测试固定值、公开地址、浏览器存储键、类型表达式，以及账本公开 pieUSD 合约地址；本次 19 条新增提交范围分别为零命中。没有发现真实凭据泄露。邮件原文未取得，不能宣称已识别或关闭那条具体第三方告警；没有删除历史或关闭告警。复核源码后继续剩余投稿。
+
+## 11 月 29 日缺口与 11 月 30 日实际批次
+
+当前累计 **93 个代码 PR：24 个已合并、69 个待审核**（Hono 36、Explorer 48、ZK 4、Axum 5）。11 月 30 日实际 **20/20**：Hono 一项、Explorer 十八项、Axum 一项；每条独立源码和回归均通过逐次审查及精确源码 CI。11 月 28 日为 20/20；**11 月 29 日实际 0/20**，当日完成排查和回归准备但没有提交源码 PR，不能计作完成或补填日期。新窗口已发生三日，实际投稿日期 **2/10**，累计 **40/60**，已发生日期缺口二十条。今天的提交和昨日未提交的准备工作分别记录，详见 [11 月 30 日审查](reviews/2026-11-30.md)。
+
+昨日候选中 Axum 布尔 RPC ID 问题已由他人在 #208 合并，已剔除，不重复投稿或计为本人贡献；今天另行复现 paid-call smoke 端口问题后才登记 #211 并实施。十八项旧候选的原始失败证据来自 29 日同一基线，代码、提交、推送及 PR 均发生于 30 日。
+
+Hono 本地默认五秒 CLI 聚合超时保留；显式三十秒完整 484 项覆盖率、格式、类型、构建、生产审计通过，精确源码 Linux canonical CI 使用原默认期限通过。Explorer 十八个精确源码、十八修复组合和既有 PR 兼容性组合共二十个 Linux job 全过，包含全量测试、审计、构建及禁用外网的生产 Docker/API/SPA 验收。Axum 本地 68 项 Python 及精确源码完整十四项 CI 通过，含 PostgreSQL 持久化验收。所有新提交范围 Gitleaks 零命中；没有创建付款或钱包授权。
+
+当前新窗口只按 28、30 两个真实投稿日期记录；剩余 12 月 1–7 日尚未发生，按原窗口继续，不倒填 29 日，也不声称跨月七日已经满足每自然月十日。维护者合并、组织者认可、Open Dev Data 映射/抓取/归因和奖励继续分别核验。
