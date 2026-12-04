@@ -1,14 +1,14 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-03 10:28:52 +08:00。
+线上数量与审核状态快照：2026-12-04 10:39:41 +08:00。
 
-更新日期：2026 年 12 月 3 日，按 Asia/Shanghai 记录开发日期。
+更新日期：2026 年 12 月 4 日，按 Asia/Shanghai 记录开发日期。
 
 ## 目标和统计范围
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **97 个代码 PR：44 个已合并、53 个待审核，未合并关闭为 0**（Hono 36、Explorer 49、ZK 5、Axum 6、Counter 1）。12 月 3 日截至本次更新实际 **3/20**，分别为 [Axum #235](https://github.com/tianzeshi-study/kite-x402-axum/pull/235)、[Counter #68](https://github.com/gokite-ai/kite_counter_dapp/pull/68)、[ZK #87](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/87)，均完成提交前审查及精确源码独立 CI；当天仍差 17 项。11 月 28、30 日各 20/20，11 月 29 日和 12 月 1 日均 0/20，12 月 2 日为 1/20。扩展窗口截至当前累计 **44 项源码 PR**，发生投稿的日期为 11 月 28、30 日和 12 月 2、3 日；单日达到二十项目标仍只有前两日，不倒填缺口。详见 [12 月 3 日审查](reviews/2026-12-03.md)。
+当前累计 **100 个代码 PR：45 个已合并、55 个待审核，未合并关闭为 0**（Hono 36、Explorer 49、ZK 6、Axum 8、Counter 1）。12 月 4 日截至本次更新实际 **3/20**，分别为 [ZK #92](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/92)、[Axum #246](https://github.com/tianzeshi-study/kite-x402-axum/pull/246)、[Axum #248](https://github.com/tianzeshi-study/kite-x402-axum/pull/248)，均完成逐次审查、回归及精确源码独立 CI；当天仍差 17 项。11 月 28、30 日各 20/20，11 月 29 日和 12 月 1 日均 0/20，12 月 2 日为 1/20，12 月 3 日为 3/20。扩展窗口截至当前累计 **47 项源码 PR**，发生投稿的日期为 11 月 28、30 日和 12 月 2–4 日；单日达到二十项目标仍只有前两日。累计已过七个日期的目标为 140 项，实际差额 93 项，不倒填缺口。详见 [12 月 4 日审查](reviews/2026-12-04.md)。
 
 固定 Hono 的 11 月真实源作者日期为 18–25、27–28、30，共十一日；26、29 日排查或准备不增加代码日期。12 月截至当前尚无 Hono 新源码 PR，其他指定仓库的投稿不替代登记仓库的贡献日期。各自然月有效日期独立核算，日历跨度和投稿数量均不等于组织者已经认可。
 
@@ -18,7 +18,10 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
-| 2026-12-03 | Axum [PR #235](https://github.com/tianzeshi-study/kite-x402-axum/pull/235)，关联 [Issue #234](https://github.com/tianzeshi-study/kite-x402-axum/issues/234) | 付费 Python 客户端在签名前复用已有协议/金额校验，保留整数金额和 cap 诊断兼容性 | [5b7d451](https://github.com/yuzhiyang1/kite-x402-axum/commit/5b7d4517a09ecba92113a877258f77e2374ef8f4) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47013706597) 已通过，限制见当日审查 |
+| 2026-12-04 | ZK [PR #92](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/92)，关联 [Issue #91](https://github.com/Anyi-zheng/kite-agent-zk-attestation/issues/91) | 使用 Node 自动发现 EVM 测试文件，使 Windows Node 20 的正式测试命令可运行并正确传递参数和失败退出码 | [7a312e8](https://github.com/yuzhiyang1/kite-agent-zk-attestation/commit/7a312e89fde9974bb28c0def82b94734f361ee27) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite-agent-zk-attestation/actions/runs/47247105519) 已通过，限制见当日审查 |
+| 2026-12-04 | Axum [PR #246](https://github.com/tianzeshi-study/kite-x402-axum/pull/246)，关联 [Issue #245](https://github.com/tianzeshi-study/kite-x402-axum/issues/245) | 诊断日志移除 URL 查询、片段和用户信息，完整 URL 仍用于支付资源绑定与转发 | [43363e7](https://github.com/yuzhiyang1/kite-x402-axum/commit/43363e7bc0fbc0f211c0ce95b5a81ce0faec5b51) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47249072795) 已通过，限制见当日审查 |
+| 2026-12-04 | Axum [PR #248](https://github.com/tianzeshi-study/kite-x402-axum/pull/248)，关联 [Issue #247](https://github.com/tianzeshi-study/kite-x402-axum/issues/247) | 写入时回收未再读取的过期验证条目，零 TTL 不保留结果并使旧同键结果失效 | [8fa22f3](https://github.com/yuzhiyang1/kite-x402-axum/commit/8fa22f34b5b9a3052453e91dcf029a2c0d022eb7) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47252100296) 已通过，限制见当日审查 |
+| 2026-12-03 | Axum [PR #235](https://github.com/tianzeshi-study/kite-x402-axum/pull/235)，关联 [Issue #234](https://github.com/tianzeshi-study/kite-x402-axum/issues/234) | 付费 Python 客户端在签名前复用已有协议/金额校验，保留整数金额和 cap 诊断兼容性 | [5b7d451](https://github.com/yuzhiyang1/kite-x402-axum/commit/5b7d4517a09ecba92113a877258f77e2374ef8f4) | 已于北京时间 2026-12-03 18:49 合并；[精确源码 CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47013706597) 已通过，限制见当日审查 |
 | 2026-12-03 | Counter [PR #68](https://github.com/gokite-ai/kite_counter_dapp/pull/68)，关联 [Issue #67](https://github.com/gokite-ai/kite_counter_dapp/issues/67) | 把手动及轮询回执绑定到本次交易哈希，避免错误确认和释放写入锁 | [3daa725](https://github.com/yuzhiyang1/kite_counter_dapp/commit/3daa725b441cc53f6a826263dffb00f4b476d820) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite_counter_dapp/actions/runs/47015917970) 已通过，限制见当日审查 |
 | 2026-12-03 | ZK [PR #87](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/87)，关联 [Issue #86](https://github.com/Anyi-zheng/kite-agent-zk-attestation/issues/86) | 读取一次归档接口字段，验证并存储同一快照，兼容原型 getter | [1ffddc3](https://github.com/yuzhiyang1/kite-agent-zk-attestation/commit/1ffddc3fb6702a4721b219cfc23d265a2315b8bb) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite-agent-zk-attestation/actions/runs/47019575579) 已通过，限制见当日审查 |
 | 2026-12-02 | Explorer [PR #219](https://github.com/CarryWang/kite-x402-explorer/pull/219)，关联 [Issue #218](https://github.com/CarryWang/kite-x402-explorer/issues/218) | 锁定 ws 8.23.0 修复公开的自动 Pong 内存耗尽依赖告警，其他依赖不变 | [8c58920](https://github.com/yuzhiyang1/kite-x402-explorer/commit/8c58920f41049927e8ed6fccbf20f2195ab74c0d) | 待维护者审核；精确源码 Linux/Docker CI 已通过 |
@@ -363,3 +366,11 @@ Hono 本地默认五秒 CLI 聚合超时保留；显式三十秒完整 484 项�
 反馈范围已加入 Counter：连同 Open Dev Data 登记，共 98 项 PR 完整核查，无新维护者整改。Counter 自动预览需上游 Vercel 团队批准，未尝试代替维护者授权；CodeRabbit 明确无可执行意见。Hono #233 与 Explorer #219 依赖修复仍待合并，保留的五项独立功能修复不计已投稿。
 
 每日贡献任务保持启用，至 2026 年 12 月 15 日（含当天）；原目标面板的旧 blocked 状态因工具不支持恢复/改写而未变，不据此停止实际任务，也不宣称目标完成。12 月任务一的固定仓库日期仍需继续积累。
+
+## 12 月 4 日实际交付与持续计划
+
+当前累计 **100 个代码 PR：45 个已合并、55 个待审核，未合并关闭为 0**（Hono 36、Explorer 49、ZK 6、Axum 8、Counter 1）。12 月 4 日截至本次更新实际 **3/20**，分别为 [ZK #92](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/92)、[Axum #246](https://github.com/tianzeshi-study/kite-x402-axum/pull/246)、[Axum #248](https://github.com/tianzeshi-study/kite-x402-axum/pull/248)，均完成逐次审查、回归及精确源码独立 CI；当天仍差 17 项。11 月 28、30 日各 20/20，11 月 29 日和 12 月 1 日均 0/20，12 月 2 日为 1/20，12 月 3 日为 3/20。扩展窗口截至当前累计 **47 项源码 PR**，发生投稿的日期为 11 月 28、30 日和 12 月 2–4 日；单日达到二十项目标仍只有前两日。累计已过七个日期的目标为 140 项，实际差额 93 项，不倒填缺口。详见 [12 月 4 日审查](reviews/2026-12-04.md)。
+
+五个源码仓库及 Open Dev Data #3157 共 101 项 PR 完整核查，无新维护者整改。Axum #235 已合并；Counter 自动预览需上游团队批准，CodeRabbit 无可执行意见。Hono #233 与 Explorer #219 依赖修复仍待合并，五项准备中的独立修复不计已投稿。
+
+每日贡献及既有 PR 反馈任务保持启用，贡献至 2026 年 12 月 15 日（含当天）。旧目标面板因当前接口无法恢复或改写而仍显示 blocked；实际自动任务继续执行，未宣称目标完成。12 月固定 Hono 源码日期仍为零，不能用其他仓库或材料 PR 替代。
