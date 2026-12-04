@@ -1,14 +1,14 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-04 23:46:41 +08:00。
+线上数量与审核状态快照：2026-12-05 01:54:40 +08:00。
 
-更新日期：2026 年 12 月 4 日，按 Asia/Shanghai 记录开发日期。
+更新日期：2026 年 12 月 5 日，按 Asia/Shanghai 记录开发日期。
 
 ## 目标和统计范围
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **115 个代码与回归测试 PR：57 个已合并、58 个待审核，未合并关闭为 0**（Hono 36、Explorer 49、ZK 9、Axum 19、Counter 2）。12 月 4 日截至本次快照实际 **18/20**，尚差 2 项；包含新增的所有权替换安全回归测试 [ZK #101](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/101)，其生产合约当前正确，不冒称修复了运行故障。各 PR 均完成逐次审查和精确源码验证。11 月 28、30 日各 20/20，11 月 29 日和 12 月 1 日均 0/20，12 月 2 日为 1/20，12 月 3 日为 3/20。扩展窗口实际 **62/140**，差额 78 项；五个日期发生投稿，单日达到二十项仍只有两日。不倒填缺口，不把纯测试的活动有效性视为已获主办方认可。详见 [12 月 4 日审查](reviews/2026-12-04.md)。
+当前累计 **119 个代码与回归测试 PR：57 个已合并、62 个待审核，未合并关闭为 0**（Hono 36、Explorer 49、ZK 9、Axum 23、Counter 2）。12 月 5 日截至本次快照实际 **4/20**，尚差 16 项；12 月 4 日保持实际 18/20，缺 2 项。11 月 28、30 日各 20/20，11 月 29 日和 12 月 1 日均 0/20，12 月 2 日为 1/20，12 月 3 日为 3/20。11 月 28 日至本快照的八个自然日目标共 160 项，实际 **66/160**，差额 94 项；六个日期发生源码投稿，完整达到二十项的日期仍只有两日。12 月 5 日尚在进行，以上不是当日最终数量。投稿数量、自然月指定仓库有效日期、维护者合并及组织者认可分别核验；材料和验证分支不计源码。详见 [12 月 5 日审查](reviews/2026-12-05.md)，[12 月 4 日审查](reviews/2026-12-04.md)保留历史快照。
 
 固定 Hono 的 11 月真实源作者日期为 18–25、27–28、30，共十一日；26、29 日排查或准备不增加代码日期。12 月截至当前尚无 Hono 新源码 PR，其他指定仓库的投稿不替代登记仓库的贡献日期。各自然月有效日期独立核算，日历跨度和投稿数量均不等于组织者已经认可。
 
@@ -18,6 +18,10 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-05 | Axum [PR #278](https://github.com/tianzeshi-study/kite-x402-axum/pull/278)，关联 [Issue #277](https://github.com/tianzeshi-study/kite-x402-axum/issues/277) | 客户端同时要求 HTTP 2xx 与匹配结算回报，信息响应不能报告调用成功 | [e4a609d](https://github.com/yuzhiyang1/kite-x402-axum/commit/e4a609d0ebbf6cc124fcd94374a52ceb44c150f3) | 待维护者审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47372536463)及[上游 CI](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/47373280055)全部 16 项通过，限制见当日审查 |
+| 2026-12-05 | Axum [PR #280](https://github.com/tianzeshi-study/kite-x402-axum/pull/280)，关联 [Issue #279](https://github.com/tianzeshi-study/kite-x402-axum/issues/279) | 启动前拒绝无效或非 Unicode 的上游认证配置，诊断不回显凭据 | [6c5bc0c](https://github.com/yuzhiyang1/kite-x402-axum/commit/6c5bc0ca73eafd4dcbdbae910d04c4ffb73abc9a) | 待维护者审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47376349465)及[上游 CI](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/47377063693)全部 16 项通过，限制见当日审查 |
+| 2026-12-05 | Axum [PR #282](https://github.com/tianzeshi-study/kite-x402-axum/pull/282)，关联 [Issue #281](https://github.com/tianzeshi-study/kite-x402-axum/issues/281) | 启动日志复用真实上游配置的安全格式化，去除 URL 凭据信息 | [75909ec](https://github.com/yuzhiyang1/kite-x402-axum/commit/75909ec1e5e2afaea178066b68467932c239a1f5) | 待维护者审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47380479241)及[上游 CI](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/47381163544)全部 16 项通过，限制见当日审查 |
+| 2026-12-05 | Axum [PR #284](https://github.com/tianzeshi-study/kite-x402-axum/pull/284)，关联 [Issue #283](https://github.com/tianzeshi-study/kite-x402-axum/issues/283) | 保留显式 JSON null 的请求体和内容类型，询价与单次付款重试一致 | [a0610a1](https://github.com/yuzhiyang1/kite-x402-axum/commit/a0610a11174e5bf060cc3bcb37894ad1f69b0cde) | 待维护者审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47391090786)及[上游 CI](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/47391838976)全部 16 项通过，限制见当日审查 |
 | 2026-12-04 | ZK [PR #95](https://github.com/Anyi-zheng/kite-agent-zk-attestation/pull/95)，关联 [Issue #94](https://github.com/Anyi-zheng/kite-agent-zk-attestation/issues/94) | 捕获并验证同一份叶子序列快照，保留接口与哈希格式 | [bf4227a](https://github.com/yuzhiyang1/kite-agent-zk-attestation/commit/bf4227a60d7491c1467ed8aebd1ca0be8114fa7c) | 待维护者审核；[精确源码 CI](https://github.com/yuzhiyang1/kite-agent-zk-attestation/actions/runs/47305643969) 通过，限制见当日审查 |
 | 2026-12-04 | Axum [PR #253](https://github.com/tianzeshi-study/kite-x402-axum/pull/253)，关联 [Issue #251](https://github.com/tianzeshi-study/kite-x402-axum/issues/251) | 按已过时间计算剩余重试时长，保留配额和失效语义 | [abb4004](https://github.com/yuzhiyang1/kite-x402-axum/commit/abb40045f8edda7524f88c54fbada1bb3a18f8c3) | 已合并（北京时间 12-04 19:18）；[精确源码 CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47307840087) 通过，限制见当日审查 |
 | 2026-12-04 | Axum [PR #255](https://github.com/tianzeshi-study/kite-x402-axum/pull/255)，关联 [Issue #254](https://github.com/tianzeshi-study/kite-x402-axum/issues/254) | Debug 脱敏 webhook 签名密钥，保留实际签名和解析行为 | [41b2997](https://github.com/yuzhiyang1/kite-x402-axum/commit/41b2997ce6332bf449abbcc469bdab420155939a) | 已合并（北京时间 12-04 19:19）；[精确源码 CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/47311613181) 通过，限制见当日审查 |
