@@ -98,7 +98,9 @@ def verify(rpc: KiteRpc, intent: Intent, tx_hash: str) -> Check:
         if status != 1 or not isinstance(receipt.get("logs"), list):
             raise ValueError("invalid receipt status or logs")
 
-        transfers = matching_transfers(receipt["logs"], intent)
+        transfers = matching_transfers(
+            receipt["logs"], intent, tx_hash=tx_hash, block=block, block_hash=block_hash,
+        )
         if not transfers:
             return Check("mismatch", "expected_transfer_missing", block, block_hash=block_hash)
         if len(transfers) > 1:
@@ -113,7 +115,9 @@ def verify(rpc: KiteRpc, intent: Intent, tx_hash: str) -> Check:
         return Check("unknown", "invalid_rpc_evidence")
 
 
-def matching_transfers(logs: list, intent: Intent) -> list[tuple[int, int]]:
+def matching_transfers(
+    logs: list, intent: Intent, *, tx_hash: str, block: int, block_hash: str,
+) -> list[tuple[int, int]]:
     transfers = []
     payer = "0x" + "0" * 24 + intent.payer[2:]
     recipient = "0x" + "0" * 24 + intent.recipient[2:]
@@ -129,6 +133,12 @@ def matching_transfers(logs: list, intent: Intent) -> list[tuple[int, int]]:
             continue
         if len(topics) != 3 or log.get("removed", False) is not False:
             raise ValueError("malformed or removed Transfer event")
+        # 缺省元数据保留旧RPC兼容；显式提供的归属必须与已核对的回执一致，不能只凭金额确认。
+        for field, expected in (("transactionHash", tx_hash), ("blockHash", block_hash)):
+            if field in log and hex_bytes(log[field], 32, "log " + field) != expected:
+                raise ValueError("Transfer event does not belong to the receipt")
+        if "blockNumber" in log and quantity(log["blockNumber"]) != block:
+            raise ValueError("Transfer event block number does not match the receipt")
         parties = [hex_bytes(topic, 32, "indexed address") for topic in topics[1:]]
         amount = int(hex_bytes(log.get("data"), 32, "transfer amount"), 16)
         if parties == [payer, recipient]:

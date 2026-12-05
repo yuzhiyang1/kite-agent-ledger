@@ -119,6 +119,60 @@ class ChainTests(unittest.TestCase):
         self.assertEqual(verify(rpc, INTENT, TX).reason, "rpc_wrong_chain")
         self.assertEqual(len(rpc.methods), 1)
 
+    def test_transfer_log_from_another_transaction_is_unknown(self):
+        evidence = receipt(logs=[transfer() | {"transactionHash": "0x" + "c" * 64}])
+        self.assertEqual(verify(FakeRpc(evidence), INTENT, TX), Check("unknown", "invalid_rpc_evidence"))
+
+    def test_transfer_log_from_another_block_hash_is_unknown(self):
+        evidence = receipt(logs=[transfer() | {"blockHash": "0x" + "c" * 64}])
+        self.assertEqual(verify(FakeRpc(evidence), INTENT, TX), Check("unknown", "invalid_rpc_evidence"))
+
+    def test_transfer_log_from_another_block_number_is_unknown(self):
+        evidence = receipt(logs=[transfer() | {"blockNumber": "0x12"}])
+        self.assertEqual(verify(FakeRpc(evidence), INTENT, TX), Check("unknown", "invalid_rpc_evidence"))
+
+    def test_transfer_log_rejects_malformed_supplied_membership(self):
+        # 字段缺省保留兼容；显式null、错误类型及畸形编码不能冒充“没有提供”。
+        cases = {
+            "transactionHash": [None, True, 17, "", "0x01", "0x" + "g" * 64],
+            "blockHash": [None, False, 17, "", "0x01", "0x" + "g" * 64],
+            "blockNumber": [None, True, 17, "", "0x011", "0x", "0X11"],
+        }
+        for field, values in cases.items():
+            for value in values:
+                with self.subTest(field=field, value=value):
+                    evidence = receipt(logs=[transfer() | {field: value}])
+                    self.assertEqual(verify(FakeRpc(evidence), INTENT, TX), Check("unknown", "invalid_rpc_evidence"))
+
+    def test_transfer_log_accepts_matching_complete_and_partial_membership(self):
+        membership = {
+            "transactionHash": "0x" + TX[2:].upper(),
+            "blockHash": "0x" + BLOCK_HASH[2:].upper(),
+            "blockNumber": "0x11",
+        }
+        for fields in [membership, *({name: value} for name, value in membership.items())]:
+            with self.subTest(fields=fields):
+                rpc = FakeRpc(receipt(logs=[transfer() | fields]))
+                self.assertEqual(verify(rpc, INTENT, TX), Check("confirmed", "exact_transfer", 17, 2, BLOCK_HASH))
+                self.assertEqual(rpc.methods, [("eth_chainId", []), ("eth_getTransactionReceipt", [TX])])
+
+    def test_transfer_log_keeps_missing_fields_and_other_token_compatibility(self):
+        unrelated = transfer(address=RECIPIENT) | {"transactionHash": None, "blockHash": "invalid"}
+        rpc = FakeRpc(receipt(logs=[unrelated, transfer()]))
+        self.assertEqual(verify(rpc, INTENT, TX), Check("confirmed", "exact_transfer", 17, 2, BLOCK_HASH))
+
+    def test_transfer_log_contradiction_is_saved_as_unknown(self):
+        # 覆盖实际归因入口：服务回报成功与RPC日志矛盾时，账本仍必须保存未知链状态。
+        evidence = receipt(logs=[transfer() | {"transactionHash": BLOCK_HASH}])
+        with closing(Ledger(":memory:")) as ledger:
+            ledger.open_call(INTENT)
+            ledger.capture(INTENT.call_id, 200, header())
+            ledger.save_check(INTENT.call_id, TX, verify(FakeRpc(evidence), INTENT, TX))
+            row, = ledger.report(INTENT.run_id)
+            self.assertEqual(row["payment_status"], "reported_success")
+            self.assertEqual(row["chain_status"], "unknown")
+            self.assertEqual(ledger.history(INTENT.call_id)[0]["reason"], "invalid_rpc_evidence")
+
 
 class LedgerTests(unittest.TestCase):
     def test_observations_are_idempotent_and_chain_checks_are_append_only(self):
