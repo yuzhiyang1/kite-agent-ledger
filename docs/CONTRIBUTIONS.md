@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-07 02:29:17 +08:00。
+线上数量与审核状态快照：2026-12-07 03:06:46 +08:00。
 
 更新日期：2026 年 12 月 7 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,9 +8,9 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **178 个代码与回归测试 PR：62 个已合并、116 个待审核，未合并关闭为 0**（Hono 56、Explorer 61、ZK 11、Axum 35、Counter 15）。12 月 7 日实际投稿 **21/20**：Hono #280–#292 及 #294，Axum #315–#318，Counter #96–#97，Explorer #247。其中 **20 项已完成适用验证、1 项待上游批准**：18 项真实上游 CI 通过，Counter 两项上游未配置工作流，Explorer #247 为 action_required、0 个作业。追加的 #294 是当天真实独立开发，保持完整查重与验证；Fork 绿灯、空检查和等待批准均不等于上游 CI 通过。十个已发生自然日实际投稿 **125/200**，净差 75；当前门禁记录为 **124/200**，另 1 项等待批准。历史各日不足合计 78，额外投稿不抹掉过去缺口。继续至 **12 月 15 日（含当天）**，未来日期及组织者有效贡献认定仍未完成。本人材料 PR、CI 和登记不计源码数量。详见 [12 月 7 日审查](reviews/2026-12-07.md)；下方旧日期段落保留其当时快照。
+当前累计 **179 个代码与回归测试 PR：62 个已合并、117 个待审核，未合并关闭为 0**（Hono 57、Explorer 61、ZK 11、Axum 35、Counter 15）。12 月 7 日实际投稿 **22/20**：Hono #280–#292、#294、#296，Axum #315–#318，Counter #96–#97，Explorer #247。其中 **21 项已完成适用验证、1 项待上游批准**：19 项真实上游 CI 通过，Counter 两项上游未配置工作流，Explorer #247 为 action_required、0 个作业。追加 #294 和 #296 均为当天真实独立开发，保持完整查重与验证。十个已发生自然日实际投稿 **126/200**，净差 74；适用验证为 **125/200**，另 1 项等待批准。历史各日不足合计 78，额外投稿不抹掉过去缺口。继续至 **12 月 15 日（含当天）**，未来日期及组织者认定仍未完成。Fork 绿灯不代替真实上游；本人材料、CI和登记不计源码数量。详见 [12 月 7 日审查](reviews/2026-12-07.md)；下方旧日期段落保留其当时快照。
 
-固定 Hono 的 11 月真实源码作者日期为 18–25、27–28、30，共十一日。12 月真实源码作者日期为 **5、6、7 日，共三日**，仍未达到十日。7 日首批 20 项代码实际开发于 6 日；追加 #294 的 Commit 作者和 PR 发表日期均为真实 7 日，完整逐提交与文件分页已核对。12 月 8–15 日仍需至少七个真实 Hono 源码日期；其他仓库、文档、维护者 merge 和 committer 日期不能替代。代码日期不等于组织者已经认可有效贡献。
+固定 Hono 的 11 月真实源码作者日期为 18–25、27–28、30，共十一日。12 月真实源码作者日期为 **5、6、7 日，共三日**，仍未达到十日。7 日首批 20 项实际开发于 6 日；追加 #294、#296 的作者和 PR 发表日期均为真实 7 日，完整逐提交与文件分页已核对。12 月 8–15 日仍需至少七个真实 Hono 源码日期；其他仓库、文档、维护者 merge 和 committer 日期不能替代。代码日期不等于组织者已经认可有效贡献。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-07 | Hono [PR #296](https://github.com/BrKDDD/kite-x402-hono/pull/296)，关联 [Issue #295](https://github.com/BrKDDD/kite-x402-hono/issues/295) | 拒绝健康探测请求超时溢出，避免运行时截为1ms误报；保留缓存、在途与连接性语义 | [c58b44c](https://github.com/yuzhiyang1/kite-x402-hono/commit/c58b44cb2591d5f7184b8b6dc145f3075bafbd4a) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47688427951)与[真实上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47688775697)完整803及全部官方步骤通过；Native两套802/1旧CLI超时保留，限制见当日审查 |
 | 2026-12-07 | Hono [PR #294](https://github.com/BrKDDD/kite-x402-hono/pull/294)，关联 [Issue #293](https://github.com/BrKDDD/kite-x402-hono/issues/293) | 预检查提示关闭转发头信任时CIDR列表被忽略，保留实际身份策略与合法退出0 | [3d20667](https://github.com/yuzhiyang1/kite-x402-hono/commit/3d20667ea35b02acb455afb89076f99d64d9428e) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47682702603)与[真实上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47684765219)完整806及全部官方步骤通过；Native两套805/1/1旧CLI超时保留，限制见当日审查 |
 | 2026-12-06（12-07 投稿） | Hono [PR #280](https://github.com/BrKDDD/kite-x402-hono/pull/280)，关联 [Issue #258](https://github.com/BrKDDD/kite-x402-hono/issues/258) | 结算收据success只接受布尔值，避免统计与查询不一致 | [4baf8d1](https://github.com/yuzhiyang1/kite-x402-hono/commit/4baf8d1e052fa629e294bf155da7b4d9e382715a) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47556828290)及[真实上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47674286129)完整803测试及全部官方步骤通过，限制见当日审查 |
 | 2026-12-06（12-07 投稿） | Explorer [PR #247](https://github.com/CarryWang/kite-x402-explorer/pull/247)，关联 [Issue #245](https://github.com/CarryWang/kite-x402-explorer/issues/245) | 流式验收只接受字面布尔true，拒绝truthy结果冒充批准 | [2aa9eb5](https://github.com/yuzhiyang1/kite-x402-explorer/commit/2aa9eb5b41577d7bea8398ac01b5f177d0c3487b) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/47554514936) 完整299测试及构建/Docker smoke通过；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/47674630332)待维护者批准、0job，本日门禁暂不计通过，限制见当日审查 |
