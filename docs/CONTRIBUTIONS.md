@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-07 09:28:10 +08:00。
+线上数量与审核状态快照：2026-12-07 10:10:25 +08:00。
 
 更新日期：2026 年 12 月 7 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,9 +8,9 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **183 个代码与回归测试 PR：62 个已合并、121 个待审核，未合并关闭为 0**（Hono 58、Explorer 63、ZK 11、Axum 36、Counter 15）。12 月 7 日实际投稿 **26/20**：Hono #280–#292、#294、#296–#297，Axum #315–#318、#320，Counter #96–#97，Explorer #247、#249、#251。其中 **23 项已完成适用验证、3 项待上游批准**：21 项真实上游 CI 通过，Counter 两项上游未配置工作流；Explorer #247、#249、#251 均为 action_required、0 个作业，独立 Fork 成功不计为真正上游通过。全部保留真实源码和投稿日期。十个已发生自然日实际投稿 **130/200**，净差 70；适用验证为 **127/200**，另 3 项等待批准。历史各日不足合计 78，额外投稿不抹掉过去缺口。继续至 **12 月 15 日（含当天）**，未来日期及组织者认定仍未完成。本人材料、CI和登记不计源码数量。详见 [12 月 7 日审查](reviews/2026-12-07.md)；下方旧日期段落保留其当时快照。
+当前累计 **184 个代码与回归测试 PR：62 个已合并、122 个待审核，未合并关闭为 0**（Hono 59、Explorer 63、ZK 11、Axum 36、Counter 15）。12 月 7 日实际投稿 **27/20**：Hono #280–#292、#294、#296–#297、#299，Axum #315–#318、#320，Counter #96–#97，Explorer #247、#249、#251。其中 **24 项已完成适用验证、3 项待上游批准**：22 项真实上游 CI 通过，Counter 两项上游未配置工作流；Explorer #247、#249、#251 均为 action_required、0 个作业，独立 Fork 成功不计为真正上游通过。全部保留真实源码和投稿日期。十个已发生自然日实际投稿 **131/200**，净差 69；适用验证为 **128/200**，另 3 项等待批准。历史各日不足合计 78，额外投稿不抹掉过去缺口。继续至 **12 月 15 日（含当天）**，未来日期及组织者认定仍未完成。本人材料、CI和登记不计源码数量。详见 [12 月 7 日审查](reviews/2026-12-07.md)；下方旧日期段落保留其当时快照。
 
-固定 Hono 的 11 月真实源码作者日期为 18–25、27–28、30，共十一日。12 月真实源码作者日期为 **5、6、7 日，共三日**，仍未达到十日。7 日首批 20 项实际开发于 6 日；追加 #294、#296 的作者和 PR 发表日期均为真实 7 日。#297 的核心代码实际为 6 日，7 日仅 README 协调；Explorer #249、#251 实际开发于 7 日，不替代固定 Hono 日期。完整逐提交与文件分页已核对。12 月 8–15 日仍需至少七个真实 Hono 源码日期；其他仓库、文档、维护者 merge 和 committer 日期不能替代。代码日期不等于组织者已经认可有效贡献。
+固定 Hono 的 11 月真实源码作者日期为 18–25、27–28、30，共十一日。12 月真实源码作者日期为 **5、6、7 日，共三日**，仍未达到十日。7 日首批 20 项实际开发于 6 日；追加 #294、#296、#299 的作者和 PR 发表日期均为真实 7 日。#297 的核心代码实际为 6 日，7 日仅 README 协调；Explorer #249、#251 实际开发于 7 日，不替代固定 Hono 日期。完整逐提交与文件分页已核对。12 月 8–15 日仍需至少七个真实 Hono 源码日期；其他仓库、文档、维护者 merge 和 committer 日期不能替代。代码日期不等于组织者已经认可有效贡献。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-07 | Hono [PR #299](https://github.com/BrKDDD/kite-x402-hono/pull/299)，关联 [Issue #298](https://github.com/BrKDDD/kite-x402-hono/issues/298) | 独立 CORS 白名单向允许的浏览器开放已有幂等重放标记，保留缓存指纹和付款行为 | [6e023ea](https://github.com/yuzhiyang1/kite-x402-hono/commit/6e023ea510a2f6cc9d9d3c49b8cc6b14d04636b2) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47732884069)和[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47733201520)各 801/801 及全部官方验收、审计、打包与安装检查通过；122 文件实际包默认敏感信息扫描通过，限制见当日审查 |
 | 2026-12-07 | Explorer [PR #251](https://github.com/CarryWang/kite-x402-explorer/pull/251)，关联 [Issue #250](https://github.com/CarryWang/kite-x402-explorer/issues/250) | 合法 constructor 服务缺少探测时不再读取继承属性导致目录报错；统计、筛选及详情只接收自有观测 | [59938de](https://github.com/yuzhiyang1/kite-x402-explorer/commit/59938dec96885129b969321b531837efa6480a73) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/47728731287)295/295 及禁外网生产 Docker/API/SPA 通过；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/47729189556)待维护者批准、0 作业，不计真正上游成功，限制见当日审查 |
 | 2026-12-07 | Explorer [PR #249](https://github.com/CarryWang/kite-x402-explorer/pull/249)，关联 [Issue #248](https://github.com/CarryWang/kite-x402-explorer/issues/248) | 注册PR模板不再自动勾选未经执行的Playground和未付款402验收 | [42f0368](https://github.com/yuzhiyang1/kite-x402-explorer/commit/42f0368944f98d1cad9e4345eb7f3951249b837a) | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/47720264172)完整291及禁外网生产Docker/API/SPA通过；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/47720747295)待维护者批准、0job，门禁暂不计通过，限制见当日审查 |
 | 2026-12-06（12-07 投稿及文档协调） | Hono [PR #297](https://github.com/BrKDDD/kite-x402-hono/pull/297)，关联 [Issue #263](https://github.com/BrKDDD/kite-x402-hono/issues/263) | 同客户端重叠计数调用共享最高在途窗口，避免响应未返时回退时钟取得新额度 | [ad87e50](https://github.com/yuzhiyang1/kite-x402-hono/commit/ad87e5039311470a984f31d5bb00f7dbb0f6ed4c)（原代码）；[17c8542](https://github.com/yuzhiyang1/kite-x402-hono/commit/17c8542594c3adb85490a576101e219a647752c9)（README协调后的当前头） | 待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47690744786)与[真实上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47718114960)完整803及全部官方步骤通过；Native两套802/1旧CLI超时保留，不增加7日源码日期，限制见当日审查 |
