@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-07 14:17:21+08:00。
+线上数量与审核状态快照：2026-12-07 14:45:44+08:00。
 
 更新日期：2026 年 12 月 7 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,7 +8,7 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **187 个代码与回归测试 PR：62 个已合并、125 个待审核，未合并关闭为 0**（Hono 62、Explorer 63、ZK 11、Axum 36、Counter 15）。12 月 7 日实际投稿 **30/20**：Hono #280–#292、#294、#296–#297、#299、#301、#303、#305，Axum #315–#318、#320，Counter #96–#97，Explorer #247、#249、#251。其中 **27 项已完成适用验证、3 项待上游批准**：25 项真实上游 CI 通过，Counter 两项上游未配置工作流；Explorer #247、#249、#251 均为 action_required、0 个作业，独立 Fork 成功不计为真正上游通过。全部保留真实源码和投稿日期。十个已发生自然日实际投稿 **134/200**，净差 66；适用验证为 **131/200**，另 3 项等待批准。历史各日不足合计 78，额外投稿不抹掉过去缺口。继续至 **12 月 15 日（含当天）**，未来日期及组织者认定仍未完成。本人材料、CI和登记不计源码数量。详见 [12 月 7 日审查](reviews/2026-12-07.md)；下方旧日期段落保留其当时快照。 新增 #301、#303、#305 均保持 Draft 草稿状态，适用验证通过与维护者接受分别统计。
+当前累计 **188 个代码与回归测试 PR：62 个已合并、126 个待审核，未合并关闭为 0**（Hono 63、Explorer 63、ZK 11、Axum 36、Counter 15）。12 月 7 日实际投稿 **31/20**：Hono #280–#292、#294、#296–#297、#299、#301、#303、#305、#307，Axum #315–#318、#320，Counter #96–#97，Explorer #247、#249、#251。其中 **28 项已完成适用验证、3 项待上游批准**：26 项真实上游 CI 通过，Counter 两项上游未配置工作流；Explorer #247、#249、#251 均为 action_required、0 个作业，独立 Fork 成功不计为真正上游通过。全部保留真实源码和投稿日期。十个已发生自然日实际投稿 **135/200**，净差 65；适用验证为 **132/200**，另 3 项等待批准。历史各日不足合计 78，额外投稿不抹掉过去缺口。继续至 **12 月 15 日（含当天）**，未来日期及组织者认定仍未完成。本人材料、CI和登记不计源码数量。详见 [12 月 7 日审查](reviews/2026-12-07.md)；下方旧日期段落保留其当时快照。 新增 #301、#303、#305、#307 均保持 Draft 草稿状态，适用验证通过与维护者接受分别统计。
 
 固定 Hono 的 11 月真实源码作者日期为 18–25、27–28、30，共十一日。12 月真实源码作者日期为 **5、6、7 日，共三日**，仍未达到十日。7 日首批 20 项实际开发于 6 日；追加 #294、#296、#299、#301 的作者和 PR 发表日期均为真实 7 日。#297 的核心代码实际为 6 日，7 日仅 README 协调；Explorer #249、#251 实际开发于 7 日，不替代固定 Hono 日期。完整逐提交与文件分页已核对。12 月 8–15 日仍需至少七个真实 Hono 源码日期；其他仓库、文档、维护者 merge 和 committer 日期不能替代。代码日期不等于组织者已经认可有效贡献。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-07 | Hono [PR #307](https://github.com/BrKDDD/kite-x402-hono/pull/307)，关联 [Issue #306](https://github.com/BrKDDD/kite-x402-hono/issues/306) | 回执缓存拒绝非字符串 key/payer，避免非法记录挤掉有效回执及对象引用污染后读 | [d4036eb](https://github.com/yuzhiyang1/kite-x402-hono/commit/d4036eb70a4ceb1a814e620b5fbd4f6d9a1342a9) | Draft 草稿待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47765802726)及[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47766120709)各 816/816 和全部官方步骤通过；122 文件实际包默认解码敏感信息扫描通过，限制见当日审查 |
 | 2026-12-07 | Hono [PR #305](https://github.com/BrKDDD/kite-x402-hono/pull/305)，关联 [Issue #304](https://github.com/BrKDDD/kite-x402-hono/issues/304) | 为默认 HTTP facilitator 的既有 JSON Schema 防御补充网关集成回归，生产逻辑及依赖不变 | [da8749e](https://github.com/yuzhiyang1/kite-x402-hono/commit/da8749e48012a8364a7489a897bb247f13a063ff) | Draft 草稿待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47761519212)及[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47762355471)各 800/800 和全部官方步骤通过；122 文件实际包默认解码敏感信息扫描通过，限制见当日审查 |
 | 2026-12-07 | Hono [PR #303](https://github.com/BrKDDD/kite-x402-hono/pull/303)，关联 [Issue #302](https://github.com/BrKDDD/kite-x402-hono/issues/302) | 可选 Webhook 通知在传输忽略 abort 时仍有响应等待上界；迟到响应清理及拒绝观察，不重试通知或付款 | [97faed0](https://github.com/yuzhiyang1/kite-x402-hono/commit/97faed04126020adeec6171d0e95cafad129d6ab) | Draft 草稿待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47756880197)及[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47757401221)各 804/804 和全部官方步骤通过；122 文件实际包默认解码敏感信息扫描通过，限制见当日审查 |
 | 2026-12-07 | Hono [PR #301](https://github.com/BrKDDD/kite-x402-hono/pull/301)，关联 [Issue #300](https://github.com/BrKDDD/kite-x402-hono/issues/300) | 手工就绪缓存复制失败时保留旧快照及原到期时间，避免拒绝更新后持续读取报错 | [219fcc9](https://github.com/yuzhiyang1/kite-x402-hono/commit/219fcc93d30bfc64b7aef08a630c708c3f643e77) | Draft 草稿待审核；[精确源 Fork CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/47741476172)及[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/47741895435)各 801/801 和全部官方步骤通过；122 文件实际包默认解码敏感信息扫描通过，限制见当日审查 |
