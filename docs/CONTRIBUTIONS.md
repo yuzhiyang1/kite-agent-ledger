@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-09T21:05:46+08:00。
+线上数量与审核状态快照：2026-12-09T22:20:35+08:00。
 
 更新日期：2026 年 12 月 9 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,9 +8,9 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **212 个代码、回归测试及CI维护 PR：97 个已合并、115 个待审核，未合并关闭为 0**（Hono74、Explorer68、ZK11、Axum43、Counter16）。12月9日截至快照实际 **16/20**、适用验证 **13/20**，分别差4/7项；15项应用代码/回归/性能及1项CI维护329。12月8日仍8实际/6适用，历史缺口不倒填。窗口11月28日至今真实投稿 **159/240**、适用 **151/240**。Explorer155/247/249/251/253/255/258/260/262九项真正上游待批准、0job，Fork成功不替代上游执行。Axum286原PR维护不增投稿数；Counter100无上游Actions单列。Open Dev Data登记合并不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献、归因和激励分别待证。详见[当日审查](reviews/2026-12-09.md)，旧段落保留历史快照。
+当前累计 **214 个代码、回归测试及CI维护 PR：97 个已合并、117 个待审核，未合并关闭为 0**（Hono76、Explorer68、ZK11、Axum43、Counter16）。12月9日截至快照实际 **18/20**、适用验证 **15/20**，分别差2/5项；17项应用代码/回归/性能及1项CI维护329。12月8日仍8实际/6适用，历史缺口不倒填。窗口11月28日至今真实投稿 **161/240**、适用 **153/240**。Explorer155/247/249/251/253/255/258/260/262九项真正上游待批准、0job，Fork成功不替代上游执行。Axum286原PR维护不增投稿数；Counter100无上游Actions单列。Open Dev Data登记合并不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献、归因和激励分别待证。详见[当日审查](reviews/2026-12-09.md)，旧段落保留历史快照。
 
-固定 Hono 的 11 月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍需五个不同日期。本批Axum353不增加固定Hono日期。CI-only329和材料不计实质源码日期；12月10–15日六个未来日期中至少五日仍需真实贡献，不预制旧提交跨日投稿；实质合规与组织者认定分别核对。
+固定 Hono 的 11 月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍需五个不同日期。本批Hono336/338均为12月9日，不重复增加日期。CI-only329和材料不计实质源码日期；12月10–15日六个未来日期中至少五日仍需真实贡献，不预制旧提交跨日投稿；实质合规与组织者认定分别核对。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,8 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-09 | [Hono PR #338](https://github.com/BrKDDD/kite-x402-hono/pull/338)，关联 [Issue #337](https://github.com/BrKDDD/kite-x402-hono/issues/337) | 修复空正文上游响应交接时丢失已观察到的调用方取消 | [2f00ff9](https://github.com/yuzhiyang1/kite-x402-hono/commit/2f00ff9d487e555690e7c5899847bed4ee431d36) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48321873163)和[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48322210786)各完整官方作业981/0、无skip，执行树及129文件包匹配；范围和限制见当日审查 |
+| 2026-12-09 | [Hono PR #336](https://github.com/BrKDDD/kite-x402-hono/pull/336)，关联 [Issue #335](https://github.com/BrKDDD/kite-x402-hono/issues/335) | TrafficShaper优先级队列生命周期与独立任务集合模型比较 | [979c3b3](https://github.com/yuzhiyang1/kite-x402-hono/commit/979c3b30536c6356c4a5fcc28622e0b6b7492a83) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48315968724)和[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48316584250)各完整官方作业981/0、无skip，执行树及129文件包匹配；范围和限制见当日审查 |
 | 2026-12-09 | [Axum PR #353](https://github.com/tianzeshi-study/kite-x402-axum/pull/353)，关联 [Issue #352](https://github.com/tianzeshi-study/kite-x402-axum/issues/352) | CORS辅助类声明支持PUT、PATCH、DELETE等示例服务路由方法 | [362f901](https://github.com/yuzhiyang1/kite-x402-axum/commit/362f901732202ee5240379fef2be77af54e5cbaf) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48307237903)和[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48307909079)各16官方作业、15实际产品树匹配，Rust749/coverage748各1旧ignored、Python165；范围和限制见当日审查 |
 | 2026-12-09 | [Axum PR #351](https://github.com/tianzeshi-study/kite-x402-axum/pull/351)，关联 [Issue #350](https://github.com/tianzeshi-study/kite-x402-axum/issues/350) | 禁止HTTP缓存免费健康、存活与就绪探测响应 | [1737846](https://github.com/yuzhiyang1/kite-x402-axum/commit/173784655a875461b86af4764c776081c332015f) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48300918817)和[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48302045505)各16官方作业、15实际产品树匹配，Rust746/coverage745各1旧ignored、Python165；范围和限制见当日审查 |
 | 2026-12-09 | [Explorer PR #262](https://github.com/CarryWang/kite-x402-explorer/pull/262)，关联 [Issue #261](https://github.com/CarryWang/kite-x402-explorer/issues/261) | 修复删除或重命名后自动添加端点产生路径碰撞 | [c3a0ca7](https://github.com/yuzhiyang1/kite-x402-explorer/commit/c3a0ca7ba7101ecc64f2e62e783864614bc5109f) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48294371769)完整297项、构建及产物验证通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48295405173)待维护者批准0job，适用门禁未完成；范围和限制见当日审查 |
