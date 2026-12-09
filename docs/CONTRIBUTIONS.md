@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-09T19:07:46+08:00。
+线上数量与审核状态快照：2026-12-09T20:31:58+08:00。
 
 更新日期：2026 年 12 月 9 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,9 +8,9 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **209 个代码、回归测试及CI维护 PR：97 个已合并、112 个待审核，未合并关闭为 0**（Hono74、Explorer67、ZK11、Axum41、Counter16）。12月9日截至快照实际 **13/20**、适用验证 **11/20**，分别差7/9项；12项应用代码/回归/性能及1项CI维护329。12月8日仍8实际/6适用，历史缺口不倒填。窗口11月28日至今真实投稿 **156/240**、适用 **149/240**。Explorer155/247/249/251/253/255/258/260八项真正上游待批准、0job，Fork成功不替代上游执行。Axum286原PR冲突已正常合并最新master解决，171Python及16项真正上游通过，维护不增投稿数；Counter100无上游Actions单列。Open Dev Data登记合并不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献、归因和激励分别待证。详见[当日审查](reviews/2026-12-09.md)，旧段落保留历史快照。
+当前累计 **211 个代码、回归测试及CI维护 PR：97 个已合并、114 个待审核，未合并关闭为 0**（Hono74、Explorer68、ZK11、Axum42、Counter16）。12月9日截至快照实际 **15/20**、适用验证 **12/20**，分别差5/8项；14项应用代码/回归/性能及1项CI维护329。12月8日仍8实际/6适用，历史缺口不倒填。窗口11月28日至今真实投稿 **158/240**、适用 **150/240**。Explorer155/247/249/251/253/255/258/260/262九项真正上游待批准、0job，Fork成功不替代上游执行。Axum286原PR维护不增投稿数；Counter100无上游Actions单列。Open Dev Data登记合并不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献、归因和激励分别待证。详见[当日审查](reviews/2026-12-09.md)，旧段落保留历史快照。
 
-固定 Hono 的 11 月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍需五个不同日期。本批Explorer260、Axum348及原286维护均不增加固定Hono日期。CI-only329和材料不计实质源码日期；12月10–15日六个未来日期中至少五日仍需真实贡献，不预制旧提交跨日投稿；实质合规与组织者认定分别核对。
+固定 Hono 的 11 月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍需五个不同日期。本批Explorer262、Axum351不增加固定Hono日期。CI-only329和材料不计实质源码日期；12月10–15日六个未来日期中至少五日仍需真实贡献，不预制旧提交跨日投稿；实质合规与组织者认定分别核对。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,8 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-09 | [Axum PR #351](https://github.com/tianzeshi-study/kite-x402-axum/pull/351)，关联 [Issue #350](https://github.com/tianzeshi-study/kite-x402-axum/issues/350) | 禁止HTTP缓存免费健康、存活与就绪探测响应 | [1737846](https://github.com/yuzhiyang1/kite-x402-axum/commit/173784655a875461b86af4764c776081c332015f) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48300918817)和[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48302045505)各16官方作业、15实际产品树匹配，Rust746/coverage745各1旧ignored、Python165；范围和限制见当日审查 |
+| 2026-12-09 | [Explorer PR #262](https://github.com/CarryWang/kite-x402-explorer/pull/262)，关联 [Issue #261](https://github.com/CarryWang/kite-x402-explorer/issues/261) | 修复删除或重命名后自动添加端点产生路径碰撞 | [c3a0ca7](https://github.com/yuzhiyang1/kite-x402-explorer/commit/c3a0ca7ba7101ecc64f2e62e783864614bc5109f) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48294371769)完整297项、构建及产物验证通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48295405173)待维护者批准0job，适用门禁未完成；范围和限制见当日审查 |
 | 2026-12-09 | [Axum PR #348](https://github.com/tianzeshi-study/kite-x402-axum/pull/348)，关联 [Issue #347](https://github.com/tianzeshi-study/kite-x402-axum/issues/347) | 六项公开账本扫描模型回归持续核对保留、索引、替换与精确汇总 | [9b88025](https://github.com/yuzhiyang1/kite-x402-axum/commit/9b880252d69745463343e5667f58b506287fe4ab) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48283715207)和[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48284775441)各16项官方作业、15实际产品树匹配；Rust743/coverage742各1旧ignored、Python165、六模型方法在两完整Rust执行各出现一次；限制见当日审查 |
 | 2026-12-09 | [Explorer PR #260](https://github.com/CarryWang/kite-x402-explorer/pull/260)，关联 [Issue #259](https://github.com/CarryWang/kite-x402-explorer/issues/259) | 补齐全部11种服务目录分类按钮，独立显示Weather与Geography | [9c4d4e4](https://github.com/yuzhiyang1/kite-x402-explorer/commit/9c4d4e485af3097b8f6734c8f194355058357b6b) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48276569831)完整293项及构建/真实产物验证通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48277370989)待维护者批准、0job，适用门禁尚未完成；限制见当日审查 |
 | 2026-12-09 | [Axum PR #345](https://github.com/tianzeshi-study/kite-x402-axum/pull/345)，关联 [Issue #344](https://github.com/tianzeshi-study/kite-x402-axum/issues/344) | 普通请求体读取失败返回400，真实和嵌套长度超限保留413 | [0400379](https://github.com/yuzhiyang1/kite-x402-axum/commit/0400379eb0a25ac782b9f912c3522e8c81f48cbf) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48268527349)与[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48269442219)两端16项官方作业、15个产品实际执行树匹配；Rust742/coverage741各保留1项既有ignored，Python161；不声称下载扫描crate产物；限制见当日审查 |
