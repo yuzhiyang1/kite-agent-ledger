@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-09T13:22:42+08:00。
+线上数量与审核状态快照：2026-12-09T17:24:16+08:00。
 
 更新日期：2026 年 12 月 9 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,9 +8,9 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **202 个代码、回归测试及CI维护 PR：97 个已合并、105 个待审核，未合并关闭为 0**（Hono 73、Explorer 65、ZK 11、Axum 38、Counter 15）。12 月 8 日实际 **8/20**、完成适用验证 **6/20**；12 月 9 日截至快照实际 **6/20**、适用 **6/20**，还各差14项，当天仍在进行。其中5项为应用代码/回归测试，1项为CI维护（Hono #329），不能把CI维护算作新增实质源码日期。11 月 28 日至今真实投稿 **149/240**，适用验证 **144/240**；历史缺口保留，其他日多投不倒填。Explorer #155/#247/#249/#251/#253/#255 共六项真正上游待批准、0job，Fork成功不替代上游执行。Open Dev Data登记已合并，另列不计源码配额。继续至 **12 月 15 日（含当天）**；维护者接受、有效贡献认定和奖励分别核对。详见 [12月8日审查](reviews/2026-12-08.md) 与 [12月9日审查](reviews/2026-12-09.md)；以下旧日期段落保留各自历史快照。
+当前累计 **207 个代码、回归测试及CI维护 PR：97 个已合并、110 个待审核，未合并关闭为 0**（Hono74、Explorer66、ZK11、Axum40、Counter16）。12月9日截至快照实际 **11/20**、适用验证 **10/20**，分别差9/10项；10项应用代码/回归/性能及1项CI维护329。12月8日仍8实际/6适用，历史缺口不倒填。窗口11月28日至今真实投稿 **154/240**、适用 **148/240**。Explorer155/247/249/251/253/255/258七项真正上游待批准、0job，Fork成功不替代上游执行；Counter100上游无Actions，独立完整门禁单列。Open Dev Data登记已合并，单列不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献认定、归因与激励分别待证。详见[当日审查](reviews/2026-12-09.md)，以下旧段落保留历史快照。
 
-固定 Hono 的 11 月本人源码作者日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍差五个不同日期。本轮完整分页核查202个投稿、固定仓库73个PR、76个本人非merge提交的实际文件；其中73个有源码/回归测试变更，纯文档和CI-only #329不增加源码日期。12月10–15日尚有六个未来日期，至少其中五日仍须真实完成Hono实质源码或回归贡献；不能预制旧提交跨日投稿，其他仓库、维护者merge及材料日期不能替代。文件识别和Git元数据不代替实质审查或组织者认定。
+固定 Hono 的 11 月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍需五个不同日期。上一批完整日历审查另存证据；本批唯一新增Hono333也在9日，不增加日期。CI-only329和其他仓库不计固定仓库实质源码日期，维护者merge和材料日期不能替代。12月10–15日六个未来日期中至少五日仍需真实贡献，不预制旧提交跨日投稿；实质合规与组织者认定分别核对。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,11 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-09 | [Axum PR #345](https://github.com/tianzeshi-study/kite-x402-axum/pull/345)，关联 [Issue #344](https://github.com/tianzeshi-study/kite-x402-axum/issues/344) | 普通请求体读取失败返回400，真实和嵌套长度超限保留413 | [0400379](https://github.com/yuzhiyang1/kite-x402-axum/commit/0400379eb0a25ac782b9f912c3522e8c81f48cbf) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48268527349)与[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48269442219)两端16项官方作业、15个产品实际执行树匹配；Rust742/coverage741各保留1项既有ignored，Python161；不声称下载扫描crate产物；限制见当日审查 |
+| 2026-12-09 | [Counter PR #100](https://github.com/gokite-ai/kite_counter_dapp/pull/100)，关联 [Issue #99](https://github.com/gokite-ai/kite_counter_dapp/issues/99) | 已成功读取为零时停用并解释减一操作，保留未知读取与增一行为 | [8ae8a3d](https://github.com/yuzhiyang1/kite_counter_dapp/commit/8ae8a3d6e3d247bdca9a760bb8834989de195d2d) | Draft待审；[独立准确源CI](https://github.com/yuzhiyang1/kite_counter_dapp/actions/runs/48257536489)Linux/Windows两作业及实际产物通过；上游0个Actions工作流，不宣称上游CI成功；限制见当日审查 |
+| 2026-12-09 | [Explorer PR #258](https://github.com/CarryWang/kite-x402-explorer/pull/258)，关联 [Issue #257](https://github.com/CarryWang/kite-x402-explorer/issues/257) | 服务详情改用原生对话框，支持键盘关闭、焦点约束和焦点恢复 | [b721bdb](https://github.com/yuzhiyang1/kite-x402-explorer/commit/b721bdbe8f25bfb3676d0576fc6509e88a38edfc) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48251438961)完整293项及构建产物验证通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48251945711)待批准、0job，尚未完成适用门禁；限制见当日审查 |
+| 2026-12-09 | [Axum PR #342](https://github.com/tianzeshi-study/kite-x402-axum/pull/342)，关联 [Issue #341](https://github.com/tianzeshi-study/kite-x402-axum/issues/341) | 新增公开指标聚合、局部重置和并发计数的五项契约回归 | [f31992a](https://github.com/yuzhiyang1/kite-x402-axum/commit/f31992a6e8977e77b6f5b6321f7042ad5fce16bb) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48243282160)与[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48244136751)两端16项官方作业、15个产品实际执行树匹配；Rust742/coverage741各保留1项既有ignored，Python161；不声称下载扫描crate产物；限制见当日审查 |
+| 2026-12-09 | [Hono PR #333](https://github.com/BrKDDD/kite-x402-hono/pull/333)，关联 [Issue #332](https://github.com/BrKDDD/kite-x402-hono/issues/332) | 内存收据缓存改用索引最小堆维护到期项，保持缓存与时间戳契约 | [e673fc9](https://github.com/yuzhiyang1/kite-x402-hono/commit/e673fc962fa40ce6b758b116e6194945177e9f42) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48239743252)与[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48240197248)两端各979项测试及全部canonical门禁、129文件实际包一致且默认解码扫描通过；限制见当日审查 |
 | 2026-12-09 | [Axum PR #340](https://github.com/tianzeshi-study/kite-x402-axum/pull/340)，关联 [Issue #339](https://github.com/tianzeshi-study/kite-x402-axum/issues/339) | Passport 本地 JSON 文件兼容 UTF-8 BOM 与 UTF-16/32 导出 | [532891d](https://github.com/yuzhiyang1/kite-x402-axum/commit/532891d6b5d6dd60c922aae56715332f92d6f9df) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48231306875)与[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48232912979)各16项官方job通过、15个实际产品执行树匹配；Python169，Rust737、coverage736，后两者各保留1项既有ignored；不声称下载并扫描新crate产物；限制见当日审查 |
 | 2026-12-09 | [Hono PR #331](https://github.com/BrKDDD/kite-x402-hono/pull/331)，关联 [Issue #330](https://github.com/BrKDDD/kite-x402-hono/issues/330) | 审计轨迹保留改用惰性环形缓冲，保持读序与深复制契约 | [528f7f7](https://github.com/yuzhiyang1/kite-x402-hono/commit/528f7f7e096de7071557cf9fb70b62b240b3daba) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48226324072)与[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48226832264)各976项测试及全部官方门禁通过；两端实际129文件包字节一致、默认解码扫描通过；限制见当日审查 |
 | 2026-12-09 | [Axum PR #338](https://github.com/tianzeshi-study/kite-x402-axum/pull/338)，关联 [Issue #337](https://github.com/tianzeshi-study/kite-x402-axum/issues/337) | 为公开 CircuitBreaker 增加五项契约回归，不声称生产缺陷 | [8b5f3e5](https://github.com/yuzhiyang1/kite-x402-axum/commit/8b5f3e57d4aecc6de378b291a8096b917e43e266) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48222450629)与[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48223073964)各16项官方job通过、15个实际产品执行树匹配；Python161，Rust742、coverage741，后两者各保留1项既有ignored；不声称下载并扫描新crate产物；限制见当日审查 |
