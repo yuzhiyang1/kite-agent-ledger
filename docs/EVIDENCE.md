@@ -40,6 +40,6 @@
 两项活动任务的逐项核对、任务一指定仓库贡献及官方登记情况见 [活动任务记录](ACTIVITY.md)。本页的原创项目验收不能替代任务一每个自然月十个不同日期的要求。
 
 - 项目版本为 `0.1.0`。公开仓库为 [yuzhiyang1/kite-agent-ledger](https://github.com/yuzhiyang1/kite-agent-ledger)，默认分支为 `trunk`。[PR #1](https://github.com/yuzhiyang1/kite-agent-ledger/pull/1) 已合并，合并提交为 `8f68f174a994b1e8d0a25b168f302ffa4140c8b5`，[合并后 CI](https://github.com/yuzhiyang1/kite-agent-ledger/actions/runs/44231906161) 已通过。
-- Open Dev Data 登记已通过本人账号提交 [PR #3157](https://github.com/electric-capital/open-dev-data/pull/3157)，上游 CI 已通过，当前等待维护者审核与合并。迁移文件为 `2026-11-18T034201_add_kite_agent_ledger`，只新增 `repadd KiteAI https://github.com/yuzhiyang1/kite-agent-ledger`。上游锁定环境下的 28 项测试、997 个迁移文件的完整验证均通过，候选生态导出确认该仓库恰好映射到 KiteAI 一次。
+- Open Dev Data 登记已通过本人账号提交 [PR #3157](https://github.com/electric-capital/open-dev-data/pull/3157)，上游 CI 已通过，并于2026年12月8日00:09+08:00由维护者合并；[合并提交3565a70](https://github.com/electric-capital/open-dev-data/commit/3565a70af0de7442e0a41f6062cdf1e753bd336d)。原迁移内容保留，公开导出、Commit抓取、作者归因及奖励仍无独立完成证据。迁移文件为 `2026-11-18T034201_add_kite_agent_ledger`，只新增 `repadd KiteAI https://github.com/yuzhiyang1/kite-agent-ledger`。上游锁定环境下的 28 项测试、997 个迁移文件的完整验证均通过，候选生态导出确认该仓库恰好映射到 KiteAI 一次。
 - 登记结果以该上游 PR 和合并后的公开生态映射为准。项目技术关联与可运行示例见 [README](../README.md)，Commit 抓取和开发者归因继续分别核验。
 - 后续按 [贡献说明](../CONTRIBUTING.md) 保存每次真实贡献日期、链接、变更摘要、测试及合并状态。
