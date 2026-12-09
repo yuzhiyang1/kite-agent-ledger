@@ -73,3 +73,7 @@
 - Open Dev Data 登记已通过本人账号提交 [PR #3157](https://github.com/electric-capital/open-dev-data/pull/3157)，上游 CI 已通过，并于2026年12月8日00:09+08:00由维护者合并；[合并提交3565a70](https://github.com/electric-capital/open-dev-data/commit/3565a70af0de7442e0a41f6062cdf1e753bd336d)。原迁移内容保留，公开导出、Commit抓取、作者归因及奖励仍无独立完成证据。迁移文件为 `2026-11-18T034201_add_kite_agent_ledger`，只新增 `repadd KiteAI https://github.com/yuzhiyang1/kite-agent-ledger`。上游锁定环境下的 28 项测试、997 个迁移文件的完整验证均通过，候选生态导出确认该仓库恰好映射到 KiteAI 一次。
 - 登记结果以该上游 PR 和合并后的公开生态映射为准。项目技术关联与可运行示例见 [README](../README.md)，Commit 抓取和开发者归因继续分别核验。
 - 后续按 [贡献说明](../CONTRIBUTING.md) 保存每次真实贡献日期、链接、变更摘要、测试及合并状态。
+
+## 2026-12-10 授权缓存组合回归
+
+截至`2026-12-10T00:26:43+08:00`，新增[Hono #346](https://github.com/BrKDDD/kite-x402-hono/pull/346)，详见[当日审查](reviews/2026-12-10.md)。6组3600步模型回放，Native和双端完整981/0、129文件包扫描及相同安装后6组通过。贡献表217行、旧216行原样保留，今日1实际/1适用，仍需19项；昨日20/17及待批准记录保留。固定Hono十二月六日仍差四日，继续至12月15日含当天。材料不计源码配额，不自合并或声称组织者认可。

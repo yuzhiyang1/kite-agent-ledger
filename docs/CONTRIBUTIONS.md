@@ -1,16 +1,16 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-09T23:21:31+08:00。
+线上数量与审核状态快照：2026-12-10T00:26:43+08:00。
 
-更新日期：2026 年 12 月 9 日，按 Asia/Shanghai 记录开发日期。
+更新日期：2026 年 12 月 10 日，按 Asia/Shanghai 记录开发日期。
 
 ## 目标和统计范围
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **216 个代码、回归测试及CI维护 PR：97 个已合并、119 个待审核，未合并关闭为 0**（Hono77、Explorer68、ZK11、Axum44、Counter16）。12月9日截至快照实际 **20/20**、适用验证 **17/20**；投稿数达到20，仍缺3项完整验证，19项应用代码/回归/性能及1项CI维护329。12月8日仍8实际/6适用，历史缺口不倒填。窗口11月28日至今真实投稿 **163/240**、适用 **155/240**。Explorer155/247/249/251/253/255/258/260/262九项真正上游待批准、0job，Fork成功不替代上游执行。Axum286原PR维护不增投稿数；Counter100无上游Actions单列。Open Dev Data登记合并不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献、归因和激励分别待证。详见[当日审查](reviews/2026-12-09.md)，旧段落保留历史快照。
+当前累计 **217 个代码、回归测试及 CI 维护 PR：97 个已合并、120 个待审核，未合并关闭为 0**（Hono78、Explorer68、ZK11、Axum44、Counter16）。12月10日截至快照实际 **1/20**、适用验证 **1/20**，仍需19项；首项为[Hono #346](https://github.com/BrKDDD/kite-x402-hono/pull/346)的授权缓存组合回归。昨日保留20实际/17适用，三项完整验证待上游批准；历史日期和缺口不倒填。窗口11月28日至今真实投稿 **164/260**、适用 **156/260**。九项 Explorer 真上游待批准记录保持单列，Fork成功不替代上游执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励仍分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
 
-固定 Hono 的 11 月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9日，共五日**，仍需五个不同日期。本批Hono342/Axum355均为12月9日，不重复增加Hono日期。CI-only329和材料不计实质源码日期；12月10–15日六个未来日期中至少五日仍需真实贡献，不预制旧提交跨日投稿；实质合规与组织者认定分别核对。
+固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10日，共六日**，仍需四个不同日期。本项为12月10日实际编写并投稿的回归代码，不倒填旧提交日期。CI-only329和材料不计实质源码日期；12月11–15日仍需至少四日真实贡献。该日期观察不代表组织者已认定有效贡献。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-10 | [Hono PR #346](https://github.com/BrKDDD/kite-x402-hono/pull/346)，关联 [Issue #345](https://github.com/BrKDDD/kite-x402-hono/issues/345) | 授权缓存 LRU/TTL 混合操作与独立访问历史模型比较，新增6组回归 | [1991c38](https://github.com/yuzhiyang1/kite-x402-hono/commit/1991c38d4340be36b4c82adf9d31eb233e62fd6f) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48347318526)及[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48347880572)均完整官方981/0、无skip，实际执行树及129文件包匹配；安装后相同6组断言通过，范围见当日审查 |
 | 2026-12-09 | [Axum PR #355](https://github.com/tianzeshi-study/kite-x402-axum/pull/355)，关联 [Issue #354](https://github.com/tianzeshi-study/kite-x402-axum/issues/354) | 以内部双端队列保留付款方历史，避免满容量淘汰时移动全部后续记录 | [5b95566](https://github.com/yuzhiyang1/kite-x402-axum/commit/5b955661dc36447220d5d84807fd0010a9985803) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48333509288)和[真正上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48334624320)各16完整官方作业、15实际产品树匹配，Rust749/coverage748各1旧ignored、Python165；范围和限制见当日审查 |
 | 2026-12-09 | [Hono PR #342](https://github.com/BrKDDD/kite-x402-hono/pull/342)，关联 [Issue #341](https://github.com/BrKDDD/kite-x402-hono/issues/341) | 断路器公开生命周期与独立失败历史模型回归 | [b9aeebb](https://github.com/yuzhiyang1/kite-x402-hono/commit/b9aeebbcbc0c23f84141f48e2801f8815885852c) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48327205922)和[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48327716403)均完整官方981/0、无skip，执行树及129文件包匹配；范围和限制见当日审查 |
 | 2026-12-09 | [Hono PR #338](https://github.com/BrKDDD/kite-x402-hono/pull/338)，关联 [Issue #337](https://github.com/BrKDDD/kite-x402-hono/issues/337) | 修复空正文上游响应交接时丢失已观察到的调用方取消 | [2f00ff9](https://github.com/yuzhiyang1/kite-x402-hono/commit/2f00ff9d487e555690e7c5899847bed4ee431d36) | Draft待审；[准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48321873163)和[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48322210786)各完整官方作业981/0、无skip，执行树及129文件包匹配；范围和限制见当日审查 |
