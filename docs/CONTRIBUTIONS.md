@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-10T03:58:48+08:00。
+线上数量与审核状态快照：2026-12-10T04:32:54+08:00。
 
 更新日期：2026 年 12 月 10 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,7 +8,7 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **222 个代码、回归测试及 CI 维护 PR：97 个已合并、125 个待审核，未合并关闭为 0**（Hono79、Explorer69、ZK11、Axum46、Counter17）。12月10日截至快照实际 **6/20**、适用验证 **5/20**，还需14项投稿、15项完整适用验证。今日Hono346/348、Axum357/359及[Counter #102](https://github.com/gokite-ai/kite_counter_dapp/pull/102)完成适用验证；Explorer265独立门禁通过，真正上游仍待批准、0作业，未计适用通过。Counter上游未配置Actions，仅声称独立双系统验证。昨日20实际/17适用及历史缺口保留，不倒填。窗口11月28日至今真实投稿 **169/260**、适用 **160/260**。十项Explorer真正上游待批准记录单列，Fork通过不替代上游执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
+当前累计 **223 个代码、回归测试及 CI 维护 PR：97 个已合并、126 个待审核，未合并关闭为 0**（Hono79、Explorer70、ZK11、Axum46、Counter17）。12月10日截至快照实际 **7/20**、适用验证 **5/20**，还需13项投稿、15项完整适用验证。今日Hono346/348、Axum357/359及Counter102完成适用验证；Explorer265与新增[Explorer #267](https://github.com/CarryWang/kite-x402-explorer/pull/267)独立门禁通过，真正上游仍待批准、0作业，未计适用通过。Counter上游0工作流，仅称独立双系统验证。昨日20实际/17适用及历史缺口保留，不倒填。窗口11月28日至今真实投稿 **170/260**、适用 **160/260**。十一项Explorer真正上游待批准单列，Fork通过不替代上游执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
 
 固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10日，共六日**，仍需四个不同日期。本日源码及回归代码均在12月10日实际编写并投稿，不倒填旧提交日期。CI-only329和材料不计实质源码日期；12月11–15日仍需至少四日真实贡献。该日期观察不代表组织者已认定有效贡献。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-10 | [Explorer PR #267](https://github.com/CarryWang/kite-x402-explorer/pull/267)，关联 [Issue #266](https://github.com/CarryWang/kite-x402-explorer/issues/266) | 目录卡片最小列宽受容器限制，修复手机视口裁切，保留较大视口布局 | [82b41f1](https://github.com/yuzhiyang1/kite-x402-explorer/commit/82b41f1e3cc1df488026b77f6f90ce727a5f7311) | 已投稿Draft；真实App原3过3裁切失败、修开发6/生产6过，Native283过8旧skip；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48397171669)完整Linux291无skip、实际开发6/生产6及无网络容器烟测通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48397787606)待批准0job，未计适用通过 |
 | 2026-12-10 | [Counter PR #102](https://github.com/gokite-ai/kite_counter_dapp/pull/102)，关联 [Issue #101](https://github.com/gokite-ai/kite_counter_dapp/issues/101) | 补充真实App钱包发现、选择去重及静默恢复七场景，不修改生产代码 | [e59c384](https://github.com/yuzhiyang1/kite_counter_dapp/commit/e59c38423d6cd196b797e644e4e9e38512424e11) | 已投稿Draft；Native及Linux真实页面开发/生产各7过；[双系统准确源CI](https://github.com/yuzhiyang1/kite_counter_dapp/actions/runs/48388860156)原8测试无skip、lint/build通过，真实产物扫描0发现；上游0工作流，不冒称上游CI通过 |
 | 2026-12-10 | [Explorer PR #265](https://github.com/CarryWang/kite-x402-explorer/pull/265)，关联 [Issue #264](https://github.com/CarryWang/kite-x402-explorer/issues/264) | 品牌返回入口改为原生按钮，支持Tab/Enter/Space及可见焦点，保留原布局和回调 | [dcd52ea](https://github.com/yuzhiyang1/kite-x402-explorer/commit/dcd52ea6f190888826e2378835c6c445ddf9454f) | 已投稿Draft；真实App浏览器原1过5失败、修6过，Native283过8旧平台skip；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48377899533)完整Linux291无skip、无网络容器烟测通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48378589004)待批准0job，未计适用通过 |
 | 2026-12-10 | [Hono PR #348](https://github.com/BrKDDD/kite-x402-hono/pull/348)，关联 [Issue #347](https://github.com/BrKDDD/kite-x402-hono/issues/347) | 结算保留队列改用有界循环槽位及付款人交易索引，保留FIFO、去重、快照和网络绑定 | [5d6015f](https://github.com/yuzhiyang1/kite-x402-hono/commit/5d6015f59f40f84a44cc77c639a2aee3ec4e6c01) | Draft待审；Native完整检查/覆盖率985，原修同10兼容用例及3840次历史操作；安装后公开API10项、真实129文件包扫描、[准确源](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48369858174)与[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48370404038)完整原步骤通过 |
