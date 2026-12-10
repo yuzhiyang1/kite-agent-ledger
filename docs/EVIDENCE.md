@@ -149,3 +149,7 @@
 ## 2026-12-10 Counter只读读取回归
 
 截至`2026-12-10T12:46:19+08:00`新增[Counter #110](https://github.com/gokite-ai/kite_counter_dapp/pull/110)，见[当日审查](reviews/2026-12-10.md)。仅两新测试/MD，生产及原测试/依赖不变；Native/Linux开发7生产7、双OS原8钱包测试/lint/build和真实产物扫描0通过，RPC全部本地生成。上游0工作流，完整独立README适用验证。235行保留旧234与全部审查；今日19实际11适用，材料/日期配额0，目标至15日含当天。
+
+## 2026-12-10 服务提交指南键盘修复
+
+截至`2026-12-10T13:16:23+08:00`新增[Explorer #281](https://github.com/CarryWang/kite-x402-explorer/pull/281)，见[当日审查](reviews/2026-12-10.md)。原1过7键盘fail、修Native/Linux均开发8生产8；准确源Linux291无skip/Docker过，4源blob与8构建字节一致，1既有公开地址告警0凭据。真正上游仍待批准0job。236行保留旧235和全部审查；今日20实际11适用，投稿数量达标而完整验证未达，材料/日期配额0，目标至15日含当天。
