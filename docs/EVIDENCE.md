@@ -137,3 +137,7 @@
 ## 2026-12-10 Builder窄屏布局
 
 截至`2026-12-10T10:59:37+08:00`，新增[Explorer #275](https://github.com/CarryWang/kite-x402-explorer/pull/275)，见[当日审查](reviews/2026-12-10.md)。真实App原4过3越界fail，最终Native与Linux均开发7/生产7；初始YAML和Native三宽度前后控件边界不变。Linux291无skip与Docker烟测通过。真正上游待批准0job；232表行保留旧231和全部审查。今日16实际10适用，材料配额/日期0，目标至15日含当天。
+
+## 2026-12-10 窄屏初始导航
+
+截至`2026-12-10T11:34:48+08:00`，新增[Explorer #277](https://github.com/CarryWang/kite-x402-explorer/pull/277)，见[当日审查](reviews/2026-12-10.md)。原3过4实际越界fail，最终Native/Linux均开发7/生产7；直接移动宽度初始加载，1024/1440控件度量保持原样。Linux291无skip和Docker烟测过，真正上游待批准0job；233表行保留旧232与全部审查。今日17实际10适用；材料配额及日期0，目标至15日含当天。
