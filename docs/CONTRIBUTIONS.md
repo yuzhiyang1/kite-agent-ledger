@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-10T11:34:48+08:00。
+线上数量与审核状态快照：2026-12-10T12:20:51+08:00。
 
 更新日期：2026 年 12 月 10 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,7 +8,7 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **233 个代码、回归测试及 CI 维护 PR：97 个已合并、136 个待审核，未合并关闭为 0**（Hono80、Explorer75、ZK11、Axum47、Counter20）。12月10日截至快照实际 **17/20**、适用验证 **10/20**，还需3项投稿、10项完整适用验证。今日Hono346/348/350、Axum357/359/361、Counter102/104/106/108完成适用验证；Counter无上游Actions，其适用验证为完整独立README门禁。Explorer265/267/269/271/273/275及新增[Explorer #277](https://github.com/CarryWang/kite-x402-explorer/pull/277)独立门禁通过，真正上游待批准、0作业，未计适用通过。昨日20实际/17适用及历史缺口保留，不倒填。窗口11月28日至今真实投稿 **180/260**、适用 **165/260**。十六项Explorer真正上游待批准单列，Fork通过不替代已有上游工作流执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
+当前累计 **234 个代码、回归测试及 CI 维护 PR：97 个已合并、137 个待审核，未合并关闭为 0**（Hono80、Explorer76、ZK11、Axum47、Counter20）。12月10日截至快照实际 **18/20**、适用验证 **10/20**，还需2项投稿、10项完整适用验证。今日Hono346/348/350、Axum357/359/361、Counter102/104/106/108完成适用验证；Counter无上游Actions，其适用验证为完整独立README门禁。Explorer265/267/269/271/273/275/277及新增[Explorer #279](https://github.com/CarryWang/kite-x402-explorer/pull/279)独立门禁通过，真正上游待批准、0作业，未计适用通过。昨日20实际/17适用及历史缺口保留，不倒填。窗口11月28日至今真实投稿 **181/260**、适用 **165/260**。十七项Explorer真正上游待批准单列，Fork通过不替代已有上游工作流执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
 
 固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10日，共六日**，仍需四个不同日期。本日源码及回归代码均在12月10日实际编写并投稿，不倒填旧提交日期。CI-only329和材料不计实质源码日期；12月11–15日仍需至少四日真实贡献。该日期观察不代表组织者已认定有效贡献。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-10 | [Explorer PR #279](https://github.com/CarryWang/kite-x402-explorer/pull/279)，关联 [Issue #278](https://github.com/CarryWang/kite-x402-explorer/issues/278) | 去除Proof Logs匹配副本首尾空白，保留原输入、状态筛选、日志字节及支付语义 | [7780b36](https://github.com/yuzhiyang1/kite-x402-explorer/commit/7780b36db684ad1bbc737ee9fe42c700839940cd) | Draft已投稿未合并；最终同夹具原2过5匹配fail，修Native/Linux均开发7/生产7；三合成记录经真实存储适配读取，存储SHA不变、0钱包/RPC；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48469681681)Linux291无skip/Docker烟测过，3源码blob与8Native产物核验，1既有公开地址告警0凭据；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48470106501)待批准0job，适用配额0 |
 | 2026-12-10 | [Explorer PR #277](https://github.com/CarryWang/kite-x402-explorer/pull/277)，关联 [Issue #276](https://github.com/CarryWang/kite-x402-explorer/issues/276) | 修复窄屏初次加载时顶部导航/网络/日志控件被裁切；仅分组布局类和限定CSS，保持回调、状态和内联样式 | [2229207](https://github.com/yuzhiyang1/kite-x402-explorer/commit/222920715f3dbd259e01ae48cfb6b34b0a20d2b4) | Draft已投稿未合并；原真实App3过4越界fail，修最终Native/Linux均开发7/生产7；1024/1440控件度量不变；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48464204405)Linux291无skip、Docker烟测过；4源码blob/8产物逐字节核对、1既有公开地址告警0凭据；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48464639830)待批准0job，适用配额0 |
 | 2026-12-10 | [Explorer PR #275](https://github.com/CarryWang/kite-x402-explorer/pull/275)，关联 [Issue #274](https://github.com/CarryWang/kite-x402-explorer/issues/274) | 修复Builder窄屏编辑列及工具栏越界；布局类与限定CSS，保留处理、YAML、原内联样式和旧全局规则 | [e534a81](https://github.com/yuzhiyang1/kite-x402-explorer/commit/e534a8185eec0c58489fda02ccaeb54b2be085a6) | Draft已投稿未合并；真实App原4过3窄屏fail、修最终Native开发7/生产7；初始YAML及768/1024/1440前后控件边界不变；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48460183911)Linux291无skip、真实开发7/生产7及Docker烟测过；4源码blob/8产物字节核对、2公开地址误报0凭据；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48460537748)待批准0job，适用配额0 |
 | 2026-12-10 | [Explorer PR #273](https://github.com/CarryWang/kite-x402-explorer/pull/273)，关联 [Issue #272](https://github.com/CarryWang/kite-x402-explorer/issues/272) | 为Builder可见标签关联原生控件，命名重复端点字段/删除动作并暴露分类选择；保持处理、验证、YAML和样式 | [5afc01b](https://github.com/yuzhiyang1/kite-x402-explorer/commit/5afc01b5b9609b5f1d26c791311ebeebb37f3f10) | Draft已投稿未合并；真实App原1过6语义fail，最终Native开发7/生产7；YAML和12控件度量不变；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48452074396)Linux291无skip、实际开发7/生产7及Docker烟测通过；源码/产物2公开地址告警逐项复核0凭据；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48452425338)待批准0job，适用配额0 |
