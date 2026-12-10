@@ -1,6 +1,6 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-10T08:37:50+08:00。
+线上数量与审核状态快照：2026-12-10T09:15:28+08:00。
 
 更新日期：2026 年 12 月 10 日，按 Asia/Shanghai 记录开发日期。
 
@@ -8,7 +8,7 @@
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **229 个代码、回归测试及 CI 维护 PR：97 个已合并、132 个待审核，未合并关闭为 0**（Hono80、Explorer71、ZK11、Axum47、Counter20）。12月10日截至快照实际 **13/20**、适用验证 **10/20**，还需7项投稿、10项完整适用验证。今日Hono346/348/350、Axum357/359及新增[Axum #361](https://github.com/tianzeshi-study/kite-x402-axum/pull/361)、Counter102/104/106/108完成适用验证；Counter无上游Actions，其适用验证为完整独立README门禁。Explorer265/267/269独立门禁通过，真正上游仍待批准、0作业，未计适用通过。昨日20实际/17适用及历史缺口保留，不倒填。窗口11月28日至今真实投稿 **176/260**、适用 **165/260**。十二项Explorer真正上游待批准单列，Fork通过不替代已有上游工作流的执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
+当前累计 **230 个代码、回归测试及 CI 维护 PR：97 个已合并、133 个待审核，未合并关闭为 0**（Hono80、Explorer72、ZK11、Axum47、Counter20）。12月10日截至快照实际 **14/20**、适用验证 **10/20**，还需6项投稿、10项完整适用验证。今日Hono346/348/350、Axum357/359/361、Counter102/104/106/108完成适用验证；Counter无上游Actions，其适用验证为完整独立README门禁。Explorer265/267/269及新增[Explorer #271](https://github.com/CarryWang/kite-x402-explorer/pull/271)独立门禁通过，真正上游待批准、0作业，未计适用通过。昨日20实际/17适用及历史缺口保留，不倒填。窗口11月28日至今真实投稿 **177/260**、适用 **165/260**。十三项Explorer真正上游待批准单列，Fork通过不替代已有上游工作流执行。材料、Open Dev Data和验证分支不计源码配额。继续至 **12月15日（含当天）**；维护者接受、有效贡献及激励分别待证。详见[当日审查](reviews/2026-12-10.md)，旧段落保留历史快照。
 
 固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10日，共六日**，仍需四个不同日期。本日源码及回归代码均在12月10日实际编写并投稿，不倒填旧提交日期。CI-only329和材料不计实质源码日期；12月11–15日仍需至少四日真实贡献。该日期观察不代表组织者已认定有效贡献。
 
@@ -18,6 +18,7 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-10 | [Explorer PR #271](https://github.com/CarryWang/kite-x402-explorer/pull/271)，关联 [Issue #270](https://github.com/CarryWang/kite-x402-explorer/issues/270) | 修复详情代码语言选项在窄屏溢出：只改两处布局样式，保留生成/复制逻辑 | [31cf13f](https://github.com/yuzhiyang1/kite-x402-explorer/commit/31cf13f0dbc2a618370279b225dd9624a581150f) | Draft已投稿未合并；真实App原3过4布局fail、修开发7/生产7，8代码哈希不变；Native283过8旧skip；[准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48446004924)Linux291无skip、实际开发7/生产7及无网络Docker烟测通过；[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48446379888)待批准0job，未计适用通过 |
 | 2026-12-10 | [Axum PR #361](https://github.com/tianzeshi-study/kite-x402-axum/pull/361)，关联 [Issue #360](https://github.com/tianzeshi-study/kite-x402-axum/issues/360) | 公开验证缓存并发覆盖/读取/清空的整代快照契约；只新增测试，不称新生产缺陷 | [0446edc](https://github.com/yuzhiyang1/kite-x402-axum/commit/0446edc12e05c5b441a3c398bd10d1aa3ed8bece) | Draft已投稿未合并；Native新2/原库297/fmt/严格Clippy过；[准确源16作业](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/48439187964)及[真正上游16作业](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/48440196329)均Rust747/coverage746/Python165等全部过；实际58文件crate同2断言过，1原文档占位告警复核、0凭据；日期credit0 |
 | 2026-12-10 | [Counter PR #108](https://github.com/gokite-ai/kite_counter_dapp/pull/108)，关联 [Issue #107](https://github.com/gokite-ai/kite_counter_dapp/issues/107) | Counter卡片长钱包错误按可用宽度换行，保留请求ID/诊断全文并避免卡片和页面横向溢出 | [2b9bf09](https://github.com/yuzhiyang1/kite_counter_dapp/commit/2b9bf09b0dd070fd27fb95a2456f41824d64497b) | Draft已投稿未合并；原3过6失败，修Native开发9/生产9；[准确源双系统](https://github.com/yuzhiyang1/kite_counter_dapp/actions/runs/48434194187)各原8测试/lint/build，Linux开发9/生产9及真实产物扫描0通过；上游0工作流，不称上游CI通过；日期credit0 |
 | 2026-12-10 | [Counter PR #106](https://github.com/gokite-ai/kite_counter_dapp/pull/106)，关联 [Issue #105](https://github.com/gokite-ai/kite_counter_dapp/issues/105) | 交易哈希复制错误按发起交易归属、串行pending写入，防止旧回调覆盖新交易或钱包拒绝并清除重试旧错 | [34d85bb](https://github.com/yuzhiyang1/kite_counter_dapp/commit/34d85bbfad8a13711a6e66d27e6cde12343c25e5) | Draft已投稿未合并；真实App原2过4失败、修Native开发6/生产6过；[准确源双系统](https://github.com/yuzhiyang1/kite_counter_dapp/actions/runs/48427460585)均原8测试/lint/build、Linux实际开发6/生产6和产物扫描0通过；上游0工作流，不称上游CI通过；本项日期credit0 |
