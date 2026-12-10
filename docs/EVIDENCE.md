@@ -145,3 +145,7 @@
 ## 2026-12-10 Proof Logs搜索
 
 截至`2026-12-10T12:20:51+08:00`，新增[Explorer #279](https://github.com/CarryWang/kite-x402-explorer/pull/279)，见[当日审查](reviews/2026-12-10.md)。同最终夹具原2过5匹配fail，修Native/Linux均开发7/生产7；真实存储适配读取合成数据，原存储字节与SHA不变，不声称真实支付。Linux291无skip、Docker烟测过；真正上游待批准0job。234行保留旧233与全部审查；今日18实际10适用，材料配额/日期0，目标至15日含当天。
+
+## 2026-12-10 Counter只读读取回归
+
+截至`2026-12-10T12:46:19+08:00`新增[Counter #110](https://github.com/gokite-ai/kite_counter_dapp/pull/110)，见[当日审查](reviews/2026-12-10.md)。仅两新测试/MD，生产及原测试/依赖不变；Native/Linux开发7生产7、双OS原8钱包测试/lint/build和真实产物扫描0通过，RPC全部本地生成。上游0工作流，完整独立README适用验证。235行保留旧234与全部审查；今日19实际11适用，材料/日期配额0，目标至15日含当天。
