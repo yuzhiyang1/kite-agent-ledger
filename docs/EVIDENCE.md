@@ -133,3 +133,7 @@
 ## 2026-12-10 Builder原生表单名称
 
 截至`2026-12-10T09:59:43+08:00`，新增[Explorer #273](https://github.com/CarryWang/kite-x402-explorer/pull/273)，见[当日审查](reviews/2026-12-10.md)。真实App原1过6语义fail、修最终开发7/生产7，初始YAML与12控件度量不变；准确源Linux291无skip、真实开发7/生产7与Docker烟测过。真正上游待批准0job；231表行保留旧230及全部审查。今日15实际10适用，材料配额/日期0，目标至15日含当天。
+
+## 2026-12-10 Builder窄屏布局
+
+截至`2026-12-10T10:59:37+08:00`，新增[Explorer #275](https://github.com/CarryWang/kite-x402-explorer/pull/275)，见[当日审查](reviews/2026-12-10.md)。真实App原4过3越界fail，最终Native与Linux均开发7/生产7；初始YAML和Native三宽度前后控件边界不变。Linux291无skip与Docker烟测通过。真正上游待批准0job；232表行保留旧231和全部审查。今日16实际10适用，材料配额/日期0，目标至15日含当天。
