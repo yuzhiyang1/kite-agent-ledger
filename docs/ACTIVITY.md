@@ -1,6 +1,6 @@
 # KiteAI 第二期任务核对与贡献记录
 
-线上数量与审核状态快照：2026-12-12T11:19:14+08:00。
+线上数量与审核状态快照：2026-12-12T21:39:52+08:00。
 
 核验日期为 2026 年 12 月 12 日，开发日期按 Asia/Shanghai 记录。本页供参与者和组织者核验，不替代组织者审核，也不表示 EC 已完成抓取或归因。
 
@@ -8,11 +8,11 @@
 
 ## 当前结论
 
-当前累计 **241 个上游代码、回归测试及 CI 维护 PR：97 个已合并、144 个待审核，未合并关闭为 0**（Hono81、Explorer81、ZK11、Axum47、Counter21）。12月12日截至快照实际 **1/20**、适用完成 **0/20**，分别还差19项投稿和20项适用验证；新增 [Explorer #290](https://github.com/CarryWang/kite-x402-explorer/pull/290) 修复跨服务及重新打开详情时残留端点索引，独立准确源291及开发/生产同七例全过，真正上游待批准0job。补录昨日真实 [Explorer #288](https://github.com/CarryWang/kite-x402-explorer/pull/288) 的语言选中状态贡献，作者/投稿日均保持12月11日。昨日最终实际 **4/20**、适用 **1/20**，缺口16投稿/19适用保留，今天不能倒填。窗口11月28日至今 **188实际/167适用，对300已发生目标**，历史不足单列。22项Explorer上游批准等待，与Axum286上游15/16的已知coverage端口占用失败/重跑403需维护者分开；独立Fork及绿色汇总job不能替代真实上游执行。固定Hono12月仍7个实质日期差3日。继续至 **12月15日（含当天）**，本日及整体目标未完成；组织者认可与激励分别待证。详见[12月12日审查](reviews/2026-12-12.md)，旧段落保留历史快照。
+当前累计 **246 个上游代码、回归测试及 CI 维护 PR：97 个已合并、149 个待审核，未合并关闭为 0**（Hono82、Explorer85、ZK11、Axum47、Counter21）。12月12日截至2026-12-12T21:39:52+08:00实际 **6/20**、适用验证完成 **1/20**，仍差14项投稿和19项适用验证，本日继续中。新增集中补录 Explorer #292/#294/#296/#298 与 Hono #374；本批材料不新增源码投稿或日期。窗口11月28日至今 **193实际/168适用，对300个截至今日目标**；昨日11日最终4实际/1适用及16/19缺口保持原日期，不能跨日倒填。26项Explorer上游待批准0job，与Axum286上游15/16的已知coverage端口失败/重跑403需维护者分列；独立Fork通过不冒充上游执行成功。Hono #374真正上游1001测试通过，固定Hono本月8个真实源码日期，还差2日。继续至 **12月15日（含当天）**，本日及整体未完成，合并、活动认可与激励分别待证。详见[12月12日审查](reviews/2026-12-12.md)，旧审查段落保留当时快照。
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10、11日，共七日**，仍需三个不同真实日期。当前完整81项Hono头与创建日期和365完整日历相同；12月12日尚无固定Hono源码投稿，本次两项Explorer不增加固定仓库日期。不能用其他仓库、纯材料、CI-only、跨日发表旧提交或维护者merge时间代替实质日期；不代表组织者已经认定有效贡献。
+固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10、11、12日，共八日**，还需两个不同真实源码日期。原81项完整头及创建日期与完整日历一致，加本人12月12日Hono374实质回归提交后为82项；以真实作者日期核验，不取merge时间。其他四项Explorer和本材料不增加固定仓库日期。不能用纯材料、CI-only、跨日发表旧提交、其他仓库或维护者merge时间替代源码日期；最终有效贡献仍待组织者核验。
 
 投稿、自审、CI、维护者合并和组织者认可分别记录。
 
@@ -178,3 +178,29 @@ Native291项为283通过/8既有Windows跳过，类型构建通过；[独立准�
 新鲜查重203全状态PR/81Issue/134开放完整文件清单；同App284/251/228/135四个当前head经3严格直接/1原生三方临时索引组合无冲突，除同一key和注释外字节全保留，不声称组合运行。初期251上下文冲突保留，最终移开健康编辑；冷导航和观察器诊断另存，最终同一callback仍五秒。这些初次诊断不充当产品失败或成功控制。[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48923874963)action_required且0job，独立CI不替代上游，当前适用完成/合并/组织者认可均未声称。
 
 两项均按本人GitHub身份、明确文件暂存、贡献/空白/默认暂存和范围扫描、默认分支边界及普通同名显式push审查，披露AI辅助。只更新原材料29，不新建材料PR；239旧表行与所有日期、旧审查保留，加两条源记录（一条12月11日、一条12月12日）。生产/测试/构建输入未变，既有本地20测试仅在此边界复用；新准确材料头的官方矩阵和公开Markdown独立核对。材料与软件26/31不自合/不发布trunk；本材料0源码配额/日期。继续至15日含当天，目标服务当前blocked未伪改，日/小时任务ACTIVE；本日及整体未完成。
+
+## 2026-12-12 晚间五项源码集中补录（2026-12-12T21:39:52+08:00）
+
+截至本快照246源码=97合并/149待审/0关未合；今天6实际/1适用，差14投稿/19适用，本日尚在进行。窗口193实际/168适用，对300截至今日目标；昨日4/1及所有历史缺口保留，不倒填。固定Hono完整82项头/日期经原81项完整日历加12日本人实质回归核验，12月5–12共8日，还差2日，本材料无日期或源码配额。26项Explorer上游批准等待0job与Axum286的15/16 coverage端口失败及重跑403单列，保留原失败公开披露，不再次POST。Hono374自身真正上游通过；不由材料CI替其他上游提供认可。
+
+### Explorer #298：清除目录条件时一并清除父页网络筛选
+
+[PR](https://github.com/CarryWang/kite-x402-explorer/pull/298)、[Issue #297](https://github.com/CarryWang/kite-x402-explorer/issues/297)，源[`c7060e3`](https://github.com/yuzhiyang1/kite-x402-explorer/commit/c7060e37fc524f0d61fd71fd928f34495821c603)，本人作者2026-12-12T19:49:40+08:00、真实投稿2026-12-12T11:56:30Z。原2控制过5网络重置失败，四次开发/生产各7过且全部结果/原控制和raw storage一致。两个生产文件五个最小变换，内部可选父网络重置回调，原其他业务字节保留；九peer临时索引8直接/1原生三方保留其他字节，不合feature或声称组合执行。291全量、20文件包/4blob/8build核对。 [独立准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48971031255)和[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48971308547)分列：真正上游待批准action_required/0job；独立CI通过不计上游适用完成。生产构建仍1旧公开代币地址命中经原blob/值hash复核0凭据，2既有生产依赖high未改，不停规则或加ignore。
+
+### Hono #374：离线比较CLI归档文件读取和错误边界回归
+
+[PR](https://github.com/BrKDDD/kite-x402-hono/pull/374)、[Issue #373](https://github.com/BrKDDD/kite-x402-hono/issues/373)，源[`ac7a1e7`](https://github.com/yuzhiyang1/kite-x402-hono/commit/ac7a1e71618e7c4c271f13e45d52c7ded625aefa)，本人作者2026-12-12T17:50:12+08:00、真实投稿2026-12-12T09:56:30Z。只新增13项真实离线CLI子进程回归，原实现与实际安装包同13断言均过。原基线988、最终普通check及coverage1001全过无skip，真正上游亦1001及全部官方打包/安装检查通过；实际merge树等于 reviewed源，133文件包逐字节一致、默认扫描0发现。完整21标准样本避开340待审语义范围，不虚构生产缺陷或线上支付证据。 [独立准确源CI](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48960227629)和[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48960408826)分列：真正上游1001及原官方门禁通过；Draft未合并、组织者认可待核验。包默认扫描无命中。
+
+### Explorer #296：其他标签页变更后同步日志数量和已打开列表
+
+[PR](https://github.com/CarryWang/kite-x402-explorer/pull/296)、[Issue #295](https://github.com/CarryWang/kite-x402-explorer/issues/295)，源[`44a2bfa`](https://github.com/yuzhiyang1/kite-x402-explorer/commit/44a2bfa3b1dad96eafd6693a570862335e834616)，本人作者2026-12-12T15:56:24+08:00、真实投稿2026-12-12T08:05:55Z。同6单测原2过4失败、修复6全过；同7真实双页场景原3控制过4失败，四次开发/生产各7过且结果一致。观察者重读当前有效存储、不采用过期载荷、不回写。暂存1原声明上下文、范围0、实际包2=原公开storage声明与旧公开代币地址各1，逐来源复核0凭据。297全量、20文件包/4blob/8build核对。 [独立准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48950114690)和[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48950413155)分列：真正上游待批准action_required/0job；独立CI通过不计上游适用完成。生产构建仍1旧公开代币地址命中经原blob/值hash复核0凭据，2既有生产依赖high未改，不停规则或加ignore。
+
+### Explorer #294：日志抽屉的键盘焦点、关闭和返回焦点
+
+[PR](https://github.com/CarryWang/kite-x402-explorer/pull/294)、[Issue #293](https://github.com/CarryWang/kite-x402-explorer/issues/293)，源[`7b87654`](https://github.com/yuzhiyang1/kite-x402-explorer/commit/7b8765469e780c9c5d2ab286d8443340ce753bf8)，本人作者2026-12-12T13:52:13+08:00、真实投稿2026-12-12T05:59:50Z。原2控制过/6键盘失败，四次真实开发/生产各8过，全部8结果、原始日志hash/字节和原侧栏布局保留。暂存/范围各1公开storage标识，实际包4命中=同标识3次加旧公开代币地址1次，均具体来源复核0凭据，原始命中状态保留。291全量、20文件包/4blob/8build核对。 [独立准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48938825019)和[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48939157135)分列：真正上游待批准action_required/0job；独立CI通过不计上游适用完成。生产构建仍1旧公开代币地址命中经原blob/值hash复核0凭据，2既有生产依赖high未改，不停规则或加ignore。
+
+### Explorer #292：参考流程图在窄屏保留完整可读内容与局部滚动
+
+[PR](https://github.com/CarryWang/kite-x402-explorer/pull/292)、[Issue #291](https://github.com/CarryWang/kite-x402-explorer/issues/291)，源[`8cd10e2`](https://github.com/yuzhiyang1/kite-x402-explorer/commit/8cd10e2023b92dfc64ce304dc7b9cb671f59ec49)，本人作者2026-12-12T11:52:03+08:00、真实投稿2026-12-12T03:58:41Z。原2正常控制过/5窄屏场景失败；Native与Linux开发/生产各7过。20个跨平台文字scrollWidth度量差异逐字段复核，其他结果和契约保留，不宣称四份JSON全等。原生291=283过/8既有Win跳过，Linux291全过，19文件包/3blob/8build核对。 [独立准确源CI](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48927791587)和[真正上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48928118866)分列：真正上游待批准action_required/0job；独立CI通过不计上游适用完成。生产构建仍1旧公开代币地址命中经原blob/值hash复核0凭据，2既有生产依赖high未改，不停规则或加ignore。
+
+本批仅在原材料PR29集中补录，保留241旧表行、所有原日期及旧审查，增加5条当日真实源记录至246行；四个增量/九个总体Markdown文件，生产、测试、依赖和官方构建输入不改，原本地20测试证据可在未变边界复用，新材料准确head的官方Windows/Linux×Python3.11/3.13矩阵与公开Markdown另行核验。所有源码均本人署名、精确暂存、贡献/空白/敏感信息与分支边界审查，披露AI辅助。四项Explorer只用本地合成HTTP/浏览器状态，Hono离线回归不调用钱包/RPC/签名/支付；完整官方套件的原本地模拟不充当链上证据。材料不自合、不发布trunk，软件26/31仍待审；主办方有效贡献、OpenDevData登记、EC生态映射/抓取/个人归因、合并及奖励分别核验，不额外声称完成。目标仍至15日含当天，当前日与整体未完成。
