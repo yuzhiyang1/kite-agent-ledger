@@ -1,16 +1,16 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-11T19:52:58+08:00。
+线上数量与审核状态快照：2026-12-12T11:19:14+08:00。
 
-更新日期：2026 年 12 月 11 日，按 Asia/Shanghai 记录开发日期。
+更新日期：2026 年 12 月 12 日，按 Asia/Shanghai 记录开发日期。
 
 ## 目标和统计范围
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **239 个上游代码、回归测试及 CI 维护 PR：97 个已合并、142 个待审核，未合并关闭为 0**（Hono81、Explorer79、ZK11、Axum47、Counter21）。12月11日截至快照实际 **3/20**、适用完成 **1/20**，分别还差17项投稿和19项适用验证。新增 [Explorer #286](https://github.com/CarryWang/kite-x402-explorer/pull/286) 修复主导航当前位置语义，独立准确源291全过及四次真实浏览器各7全过，但真正上游待批准0job。20项Explorer批准等待与原Axum286上游coverage端口占用失败（15/16成功、重跑403需维护者）分列；Fork成功和绿色汇总job不能替代上游实际执行。11月28日至今真实投稿 **186/280**、适用 **167/280**，历史不足保留；继续至 **12月15日（含当天）**，本日和整体目标未完成，维护者及组织者认可分别待证。详见[12月11日审查](reviews/2026-12-11.md)，旧段落保留历史快照。
+当前累计 **241 个上游代码、回归测试及 CI 维护 PR：97 个已合并、144 个待审核，未合并关闭为 0**（Hono81、Explorer81、ZK11、Axum47、Counter21）。12月12日截至快照实际 **1/20**、适用完成 **0/20**，分别还差19项投稿和20项适用验证；新增 [Explorer #290](https://github.com/CarryWang/kite-x402-explorer/pull/290) 修复跨服务及重新打开详情时残留端点索引，独立准确源291及开发/生产同七例全过，真正上游待批准0job。补录昨日真实 [Explorer #288](https://github.com/CarryWang/kite-x402-explorer/pull/288) 的语言选中状态贡献，作者/投稿日均保持12月11日。昨日最终实际 **4/20**、适用 **1/20**，缺口16投稿/19适用保留，今天不能倒填。窗口11月28日至今 **188实际/167适用，对300已发生目标**，历史不足单列。22项Explorer上游批准等待，与Axum286上游15/16的已知coverage端口占用失败/重跑403需维护者分开；独立Fork及绿色汇总job不能替代真实上游执行。固定Hono12月仍7个实质日期差3日。继续至 **12月15日（含当天）**，本日及整体目标未完成；组织者认可与激励分别待证。详见[12月12日审查](reviews/2026-12-12.md)，旧段落保留历史快照。
 
-固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10、11日，共七日**，仍需三个不同日期。新增365是12月11日实际编写的七项回归测试及当天投稿，真实本人源作者时间17:37:14 +08:00；旧80项头与日期均复核，不能用跨日发表旧提交、纯材料、CI-only329或维护者合并日期代替实质日期。该观察不代表组织者已经认定有效贡献。
+固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10、11日，共七日**，仍需三个不同真实日期。当前完整81项Hono头与创建日期和365完整日历相同；12月12日尚无固定Hono源码投稿，本次两项Explorer不增加固定仓库日期。不能用其他仓库、纯材料、CI-only、跨日发表旧提交或维护者merge时间代替实质日期；不代表组织者已经认定有效贡献。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,8 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-12 | [Explorer PR #290](https://github.com/CarryWang/kite-x402-explorer/pull/290)，关联 [Issue #289](https://github.com/CarryWang/kite-x402-explorer/issues/289) | 关闭或换服务时重置详情端点，保留同次手选/语言/复制 | [c54fc7b](https://github.com/yuzhiyang1/kite-x402-explorer/commit/c54fc7becaca7080a69039c3afde01453abeb701) | Draft待审；原2控制过5失败，Native/Linux开发生产各7全过；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48923579324)291及Docker烟测全过、3blob/8build/19文件包核对；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48923874963)待批准0job；1公开地址/0凭据、2既有high保留；Hono日期0 |
+| 2026-12-11 | [Explorer PR #288](https://github.com/CarryWang/kite-x402-explorer/pull/288)，关联 [Issue #287](https://github.com/CarryWang/kite-x402-explorer/issues/287) | 八种代码示例语言暴露唯一选中状态，结构/生成/复制不变 | [85520ef](https://github.com/yuzhiyang1/kite-x402-explorer/commit/85520effc89f82a91d057942d53bb0c4a7f62061) | Draft待审；原1过6失败，四次开发生产各7全过/八代码hash与复制对照相同；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48796249038)291/Docker与3blob/8build/19文件包核对；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48796810291)待批准0job；1公开地址/0凭据、2既有high；12日仅补录，原源码与投稿日仍11日、Hono日期0 |
 | 2026-12-11 | [Explorer PR #286](https://github.com/CarryWang/kite-x402-explorer/pull/286)，关联 [Issue #285](https://github.com/CarryWang/kite-x402-explorer/issues/285) | 主导航五视图暴露唯一当前位置，保留原按钮交互和同页操作 | [ce80698](https://github.com/yuzhiyang1/kite-x402-explorer/commit/ce8069859a071d491015648a7fc820a0811d18a9) | Draft待审；原1过6失败，开发/生产及Linux各7全过；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48776382001)291全过、3blob/8build/19文件包核对；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48776876078)待批准0job；公开地址1告警/0凭据，2既有high保留；Hono日期信用0 |
 | 2026-12-11 | [Hono PR #365](https://github.com/BrKDDD/kite-x402-hono/pull/365)，关联 [Issue #364](https://github.com/BrKDDD/kite-x402-hono/issues/364) | 公共gzip字节、Buffer视图、并发归属及Promise拒绝七项回归；不修改生产代码 | [141cae2](https://github.com/yuzhiyang1/kite-x402-hono/commit/141cae21520da085250876574e14f13c6164289f) | Draft待审；Nativecheck/coverage各987全过，[准确源](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48756322636)及[真正上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48756620781)987全过、131实包默认扫描0；安装后同7断言通过；本人真实12-11测试日期，组织者待核验 |
 | 2026-12-11 | [Explorer PR #284](https://github.com/CarryWang/kite-x402-explorer/pull/284)，关联 [Issue #283](https://github.com/CarryWang/kite-x402-explorer/issues/283) | 切换实际视图回到开头，保留首次与同页阅读位置 | [7f4705c](https://github.com/yuzhiyang1/kite-x402-explorer/commit/7f4705c06ea877c12d3c4cd3e4d181f7197bcf84) | Draft待审；原3过4失败，修复开发/生产各7全过；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48740346320)291全过、实际3blob/8build与19文件包核对；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48740752051)待批准0job；1公开地址告警/0凭据、2既有high保留；Hono日期信用0 |
