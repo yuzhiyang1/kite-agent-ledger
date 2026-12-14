@@ -1,16 +1,16 @@
 # 指定项目的每日代码贡献
 
-线上数量与审核状态快照：2026-12-12T21:39:52+08:00。
+线上数量与审核状态快照：2026-12-14T15:45:42+08:00。
 
-更新日期：2026 年 12 月 12 日，按 Asia/Shanghai 记录开发日期。
+更新日期：2026 年 12 月 14 日，按 Asia/Shanghai 记录开发日期。
 
 ## 目标和统计范围
 
 用户于 2026 年 12 月 2 日要求继续贡献至 **2026-12-15（含当天，Asia/Shanghai）**，保留每天目标 20 个独立、有实际价值的上游代码 PR。既有窗口从 2026-11-28 延长至 2026-12-15，首尾共十八个自然日，历史数量和缺口保留。查重、独立修复、本人署名、真实回归和逐次 commit/PR 审查标准不降低；不足如实记录，不拆分同一问题凑数。本人材料 PR、Open Dev Data 登记及验证分支不计源码 PR。
 
-当前累计 **246 个上游代码、回归测试及 CI 维护 PR：97 个已合并、149 个待审核，未合并关闭为 0**（Hono82、Explorer85、ZK11、Axum47、Counter21）。12月12日截至2026-12-12T21:39:52+08:00实际 **6/20**、适用验证完成 **1/20**，仍差14项投稿和19项适用验证，本日继续中。新增集中补录 Explorer #292/#294/#296/#298 与 Hono #374；本批材料不新增源码投稿或日期。窗口11月28日至今 **193实际/168适用，对300个截至今日目标**；昨日11日最终4实际/1适用及16/19缺口保持原日期，不能跨日倒填。26项Explorer上游待批准0job，与Axum286上游15/16的已知coverage端口失败/重跑403需维护者分列；独立Fork通过不冒充上游执行成功。Hono #374真正上游1001测试通过，固定Hono本月8个真实源码日期，还差2日。继续至 **12月15日（含当天）**，本日及整体未完成，合并、活动认可与激励分别待证。详见[12月12日审查](reviews/2026-12-12.md)，旧审查段落保留当时快照。
+当前累计 **250 个上游代码、回归测试及 CI 维护 PR：97 个已合并、153 个待审核，未合并关闭为 0**（Hono84、Explorer86、ZK11、Axum48、Counter21；不含 Open Dev Data 登记和本人材料 PR）。12月14日截至2026-12-14T15:45:42+08:00实际 **4/20**、适用验证完成 **3/20**，仍差16项投稿和17项适用验证，本日继续中。集中补录 Hono #383/#386、Explorer #303、Axum #387，本材料不新增源码投稿或日期。窗口11月28日至今 **197实际/171适用，对340个截至今日目标**；12月12日6实际/1适用与14/19缺口、13日0/0与20/20缺口以及其余历史日期均保留，不能跨日倒填。27项上游待批准0job与Axum286上游15/16的旧coverage端口失败/重跑403分列，独立Fork通过不冒充真正上游执行。固定Hono本月9个真实源码日期，还差1日。继续至 **12月15日（含当天）**，本日及整体未完成，合并、活动认可与激励分别待证。详见[12月14日审查](reviews/2026-12-14.md)，旧审查段落保留当时快照。
 
-固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10、11、12日，共八日**，还需两个不同真实源码日期。原81项完整头及创建日期与完整日历一致，加本人12月12日Hono374实质回归提交后为82项；以真实作者日期核验，不取merge时间。其他四项Explorer和本材料不增加固定仓库日期。不能用纯材料、CI-only、跨日发表旧提交、其他仓库或维护者merge时间替代源码日期；最终有效贡献仍待组织者核验。
+固定 Hono 的11月本人实质源码日期为18–25、27–28、30，共十一日；12月为 **5、6、7、8、9、10、11、12、14日，共九日**，还需一个不同真实源码日期。完整84项头/创建日承接原83项日历并核验本人14日新实质回归：383将本月增加到9日，386也在14日，因此不增加为10日。其他仓库和本材料不增加固定Hono日期；15日必须当天真实完成实质源码或回归，不能预写未来源码日期，不能以纯材料、跨日发表旧提交或维护者merge时间替代。最终有效贡献仍待组织者核验。
 
 主办方有效贡献认定、待审 PR、Open Dev Data 映射/抓取/作者归因、原创项目持续维护及奖励验收分别核对。数量、日期和 CI 通过均不等于组织者已经认可或奖励已经完成。
 
@@ -18,6 +18,10 @@
 
 | 开发日期 | 仓库与 PR | 问题和变更 | 本人 Commit | 当前状态 |
 |---|---|---|---|---|
+| 2026-12-14 | [Hono PR #386](https://github.com/BrKDDD/kite-x402-hono/pull/386)，关联 [Issue #385](https://github.com/BrKDDD/kite-x402-hono/issues/385) | 修复JSON专用npm命令缺少模式参数 | [f4bfafd](https://github.com/yuzhiyang1/kite-x402-hono/commit/f4bfafdb80d5a8bcd4d4bd4c7cc15f39489d4edd) | 真正上游及适用门禁通过，仍待维护者审核/未合并；[准确源](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/49223457507)；[上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/49223993283)；14日已有Hono源码，独立日期+0 |
+| 2026-12-14 | [Axum PR #387](https://github.com/tianzeshi-study/kite-x402-axum/pull/387)，关联 [Issue #385](https://github.com/tianzeshi-study/kite-x402-axum/issues/385) | 真实命令行子进程的离线配置生成回归 | [08c24c5](https://github.com/yuzhiyang1/kite-x402-axum/commit/08c24c5056ca74a1893b2cc99def47aa655a7352) | 真正上游及适用门禁通过，仍待维护者审核/未合并；[准确源](https://github.com/yuzhiyang1/kite-x402-axum/actions/runs/49209112206)；[上游](https://github.com/tianzeshi-study/kite-x402-axum/actions/runs/49210122038)；固定Hono日期+0 |
+| 2026-12-14 | [Explorer PR #303](https://github.com/CarryWang/kite-x402-explorer/pull/303)，关联 [Issue #302](https://github.com/CarryWang/kite-x402-explorer/issues/302) | 窄屏诊断面板单列布局，保留原诊断状态与报告 | [ec8ab0a](https://github.com/yuzhiyang1/kite-x402-explorer/commit/ec8ab0a6be5f008eaab4856c5c84dc5aad04867f) | 真正上游待批准action_required/0job，独立CI通过不计适用完成；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/49202746426)；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/49203126609)；固定Hono日期+0 |
+| 2026-12-14 | [Hono PR #383](https://github.com/BrKDDD/kite-x402-hono/pull/383)，关联 [Issue #382](https://github.com/BrKDDD/kite-x402-hono/issues/382) | 比较函数的混合历史、反向比较和输出快照回归 | [6b71474](https://github.com/yuzhiyang1/kite-x402-hono/commit/6b714747e8fd96684bd926538d9cdef5e028468d) | 真正上游及适用门禁通过，仍待维护者审核/未合并；[准确源](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/49198845380)；[上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/49199076726)；14日首次Hono源码，本月9日 |
 | 2026-12-12 | [Explorer PR #298](https://github.com/CarryWang/kite-x402-explorer/pull/298)，关联 [Issue #297](https://github.com/CarryWang/kite-x402-explorer/issues/297) | 清除目录条件时一并清除父页网络筛选 | [c7060e3](https://github.com/yuzhiyang1/kite-x402-explorer/commit/c7060e37fc524f0d61fd71fd928f34495821c603) | 真正上游待批准action_required/0job；独立CI通过不计上游适用完成；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48971031255)；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48971308547)；固定Hono日期0 |
 | 2026-12-12 | [Hono PR #374](https://github.com/BrKDDD/kite-x402-hono/pull/374)，关联 [Issue #373](https://github.com/BrKDDD/kite-x402-hono/issues/373) | 离线比较CLI归档文件读取和错误边界回归 | [ac7a1e7](https://github.com/yuzhiyang1/kite-x402-hono/commit/ac7a1e71618e7c4c271f13e45d52c7ded625aefa) | 真正上游1001及原官方门禁通过；Draft未合并、组织者认可待核验；[准确源](https://github.com/yuzhiyang1/kite-x402-hono/actions/runs/48960227629)；[上游](https://github.com/BrKDDD/kite-x402-hono/actions/runs/48960408826)；真实12日源码日期+1，本月8日 |
 | 2026-12-12 | [Explorer PR #296](https://github.com/CarryWang/kite-x402-explorer/pull/296)，关联 [Issue #295](https://github.com/CarryWang/kite-x402-explorer/issues/295) | 其他标签页变更后同步日志数量和已打开列表 | [44a2bfa](https://github.com/yuzhiyang1/kite-x402-explorer/commit/44a2bfa3b1dad96eafd6693a570862335e834616) | 真正上游待批准action_required/0job；独立CI通过不计上游适用完成；[准确源](https://github.com/yuzhiyang1/kite-x402-explorer/actions/runs/48950114690)；[上游](https://github.com/CarryWang/kite-x402-explorer/actions/runs/48950413155)；固定Hono日期0 |
